@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mariya Nenot R | IoT Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,14 +19,15 @@
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#products">Products</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#process">Process</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <a href="#contact" class="btn-nav-cta">Let's Connect</a>
-    <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+    <a href="#contact" class="btn-nav-cta">Let's connect</a>
+    <button class="menu-toggle" aria-label="Toggle menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button>
   </div>
 </header>
 
@@ -135,17 +139,17 @@
       </svg>
     </div>
     <div class="hero-content">
-      <p class="hero-eyebrow">IoT Engineer</p>
-      <h1>Engineering <span class="accent">Embedded Systems</span> for the Connected World</h1>
+      <p class="hero-eyebrow">Embedded &amp; IoT engineer &middot; Coimbatore, India</p>
+      <h1>Engineering embedded systems for the connected world</h1>
       <p class="hero-tagline">
-        I design and build presence-sensing IoT products, combining <strong>embedded firmware</strong>,
-        <strong>computer vision</strong>, and <strong>wireless communication</strong> to help spaces
+        I design and build presence-sensing IoT products, combining embedded firmware,
+        computer vision and wireless communication to help spaces
         run only when people are actually in them. My focus is building reliable, production-ready
         connected products end to end, from embedded hardware to cloud dashboards.
       </p>
       <div class="hero-actions">
-        <a href="#projects" class="btn-primary">Explore Projects &rarr;</a>
-        <a href="#contact" class="btn-secondary">Let's Connect</a>
+        <a href="#projects" class="btn-primary">Explore projects</a>
+        <a href="#contact" class="btn-secondary">Let's connect</a>
         <div class="hero-social">
           <!-- EDIT ME: replace with your real links -->
           <a href="https://github.com/your-username" target="_blank" rel="noopener" aria-label="GitHub">
@@ -161,42 +165,45 @@
       </div>
       <div class="hero-stats">
         <div class="stat">
-          <span class="stat-num">Embedded Systems</span>
-          <span class="stat-label">ESP32 &middot; Firmware &middot; C / C++</span>
+          <span class="stat-num">Embedded systems</span>
+          <span class="stat-label">ESP32 &middot; STM32 &middot; firmware</span>
         </div>
         <div class="stat">
-          <span class="stat-num">Computer Vision</span>
-          <span class="stat-label">YOLO &middot; MobileNet SSD &middot; Real-Time Inference</span>
+          <span class="stat-num">Computer vision</span>
+          <span class="stat-label">YOLO &middot; OpenCV &middot; edge AI</span>
         </div>
         <div class="stat">
-          <span class="stat-num accent">Cloud &amp; Connectivity</span>
-          <span class="stat-label">AWS &middot; MQTT &middot; Industrial Protocols</span>
+          <span class="stat-num">Cloud and connectivity</span>
+          <span class="stat-label">AWS IoT Core &middot; MQTT &middot; BLE</span>
         </div>
       </div>
     </div>
   </div>
   <div class="tools-strip">
-    <p class="tools-strip-label">TOOLS &amp; DOMAINS I WORK WITH</p>
+    <p class="tools-strip-label">Tools I work with</p>
     <div class="tools-strip-list">
       <span>ESP32</span>
-      <span>ESP-IDF</span>
       <span>STM32</span>
-      <span>Silicon Labs</span>
+      <span>Raspberry Pi</span>
       <span>Arduino</span>
+      <span>ESP-IDF</span>
       <span>PlatformIO</span>
+      <span>FreeRTOS</span>
       <span>Embedded C / C++</span>
-      <span>Computer Vision</span>
-      <span>YOLO</span>
-      <span>MobileNet SSD</span>
+      <span>Python</span>
       <span>MQTT</span>
       <span>BLE</span>
-      <span>AWS</span>
-      <span>Industrial Protocols</span>
-      <span>Python</span>
-      <span>Full-Stack Development</span>
-      <span>Web Development</span>
-      <span>Mobile App Development</span>
-      <span>Flutter</span>
+      <span>Zigbee</span>
+      <span>RTSP</span>
+      <span>AWS IoT Core</span>
+      <span>AWS Lambda</span>
+      <span>DynamoDB</span>
+      <span>FastAPI</span>
+      <span>OpenCV</span>
+      <span>YOLO</span>
+      <span>TensorFlow Lite</span>
+      <span>Edge AI</span>
+      <span>Docker</span>
       <span>Git</span>
       <span>Linux</span>
     </div>
@@ -204,7 +211,7 @@
 </section>
 
 <section id="about" class="section">
-  <h2 class="section-title">My Story</h2>
+  <h2 class="section-title">My story</h2>
   <div class="about-content">
     <div class="about-text">
       <p class="section-subtitle">Learning fast, building faster</p>
@@ -243,108 +250,73 @@
 <section id="projects" class="section projects-pin">
  <div class="projects-sticky">
   <div class="projects-header">
-    <span class="projects-eyebrow">My Work</span>
-    <h2 class="projects-heading">Turning ideas into products</h2>
+    <h2 class="projects-heading">Projects</h2>
   </div>
 
   <div class="projects-carousel">
     <div class="projects-track">
 
-      <!-- EDIT ME: replace with your real projects -->
       <article class="project-slide">
-        <span class="project-index">01</span>
         <div class="project-slide-body">
-          <h3>Smart Home Automation Hub</h3>
-          <p class="project-subtitle">Centralized control for lighting, climate, and security</p>
-          <p class="project-desc">A Raspberry Pi based hub that controls lighting, temperature, and security sensors via MQTT, with a web dashboard for real-time monitoring.</p>
-          <div class="tags">
-            <span>Raspberry Pi</span>
-            <span>MQTT</span>
-            <span>Python</span>
-          </div>
-          <div class="project-links">
-            <a href="#" target="_blank" rel="noopener">Live Demo</a>
-            <a href="#" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-        <div class="project-slide-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 11.5 12 4l9 7.5"></path>
-            <path d="M5 10v10h14V10"></path>
-            <path d="M9 20v-6h6v6"></path>
-          </svg>
-        </div>
-      </article>
-
-      <article class="project-slide">
-        <span class="project-index">02</span>
-        <div class="project-slide-body">
-          <h3>Environmental Monitoring System</h3>
-          <p class="project-subtitle">Real-time air quality and climate tracking</p>
-          <p class="project-desc">An Arduino-based sensor network that tracks temperature, humidity, and air quality, streaming data to the cloud for visualization and alerts.</p>
-          <div class="tags">
-            <span>Arduino</span>
-            <span>C++</span>
-            <span>Cloud</span>
-          </div>
-          <div class="project-links">
-            <a href="#" target="_blank" rel="noopener">Live Demo</a>
-            <a href="#" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-        <div class="project-slide-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 4a2 2 0 0 0-4 0v10.54a4 4 0 1 0 4 0Z"></path>
-            <line x1="12" y1="8" x2="12" y2="14"></line>
-          </svg>
-        </div>
-      </article>
-
-      <article class="project-slide">
-        <span class="project-index">03</span>
-        <div class="project-slide-body">
-          <h3>Wearable Health Tracker</h3>
-          <p class="project-subtitle">Low-power vitals monitoring on the wrist</p>
-          <p class="project-desc">A low-power wearable prototype that captures heart rate and motion data, syncing to a companion app over Bluetooth Low Energy.</p>
+          <h3>BLE Presence Tracking System</h3>
+          <p class="project-subtitle">Real-time occupancy awareness over Bluetooth Low Energy</p>
+          <p class="project-desc">Built a Bluetooth Low Energy (BLE) presence detection solution using ESP-IDF and FreeRTOS with RSSI and UUID-based tracking, integrated with MQTT, AWS IoT Core, and Amazon Alexa for real-time occupancy awareness and smart automation.</p>
           <div class="tags">
             <span>BLE</span>
-            <span>Embedded C</span>
-            <span>Sensors</span>
+            <span>MQTT</span>
+            <span>AWS IoT Core</span>
           </div>
           <div class="project-links">
-            <a href="#" target="_blank" rel="noopener">Live Demo</a>
+            <a href="#" target="_blank" rel="noopener">Live demo</a>
             <a href="#" target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
-        <div class="project-slide-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20.8 4.9a5.4 5.4 0 0 0-7.6 0L12 6.1l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6l1.2 1.2L12 21l7.6-7.3 1.2-1.2a5.4 5.4 0 0 0 0-7.6Z"></path>
-            <polyline points="6 12 8.5 12 10 9 13 15 14.5 12 18 12"></polyline>
-          </svg>
+        <div class="project-slide-gallery">
+          <img src="assets/BLE-Tracking-img3.jpeg" alt="Custom BLE presence sensor PCB, front view" class="project-slide-gallery-img">
+          <img src="assets/BLE-Tracking-img4.jpeg" alt="Custom BLE presence sensor PCB, back view" class="project-slide-gallery-img">
+          <img src="assets/BLE-Tracking-img2.jpeg" alt="App dashboard showing the office room detected as present via BLE signal" class="project-slide-gallery-img">
+          <img src="assets/BLE-Tracking-img1.jpeg" alt="Calibration screen for setting the BLE presence detection RSSI threshold" class="project-slide-gallery-img">
+          <img src="assets/BLE-Tracking-img5.jpeg" alt="Amazon Alexa app showing a motion detected notification from the office sensor" class="project-slide-gallery-img">
         </div>
       </article>
 
       <article class="project-slide">
-        <span class="project-index">04</span>
         <div class="project-slide-body">
-          <h3>Real-Time Occupancy Detection</h3>
-          <p class="project-subtitle">Computer vision based people-counting for smart spaces</p>
-          <p class="project-desc">A YOLO-based vision pipeline that detects and counts people in a room in real time, feeding occupancy data into an automation dashboard.</p>
+          <h3>AWS IoT Device Management Platform</h3>
+          <p class="project-subtitle">Secure device provisioning and remote monitoring</p>
+          <p class="project-desc">Built a cloud-based device management system using AWS IoT Core, Lambda, DynamoDB, and MQTT for secure device provisioning, telemetry, and remote monitoring.</p>
           <div class="tags">
-            <span>Computer Vision</span>
-            <span>YOLO</span>
-            <span>Python</span>
+            <span>AWS IoT Core</span>
+            <span>Lambda</span>
+            <span>DynamoDB</span>
           </div>
           <div class="project-links">
-            <a href="#" target="_blank" rel="noopener">Live Demo</a>
+            <a href="#" target="_blank" rel="noopener">Live demo</a>
             <a href="#" target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
         <div class="project-slide-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-            <circle cx="12" cy="12" r="3"></circle>
-          </svg>
+          <span class="project-num">02</span>
+        </div>
+      </article>
+
+      <article class="project-slide">
+        <div class="project-slide-body">
+          <h3>AI-Based Edge Presence Detection System</h3>
+          <p class="project-subtitle">Real-time human detection running fully on device</p>
+          <p class="project-desc">Developed a real-time human presence detection system using YOLO, OpenCV, and Raspberry Pi, enabling edge AI inference for intelligent automation applications.</p>
+          <div class="tags">
+            <span>YOLO</span>
+            <span>OpenCV</span>
+            <span>Raspberry Pi</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener">Live demo</a>
+            <a href="#" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <div class="project-slide-icon">
+          <span class="project-num">03</span>
         </div>
       </article>
 
@@ -356,14 +328,69 @@
       <span class="dot active" data-slide="0"></span>
       <span class="dot" data-slide="1"></span>
       <span class="dot" data-slide="2"></span>
-      <span class="dot" data-slide="3"></span>
     </div>
     <div class="projects-arrows">
-      <button class="arrow-btn" id="projects-prev" aria-label="Previous project">&#10094;</button>
-      <button class="arrow-btn" id="projects-next" aria-label="Next project">&#10095;</button>
+      <button class="arrow-btn" id="projects-prev" aria-label="Previous project"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+      <button class="arrow-btn" id="projects-next" aria-label="Next project"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
     </div>
   </div>
  </div>
+</section>
+
+<section id="products" class="section">
+  <h2 class="section-title">Products delivered</h2>
+  <p class="section-lede">Selected products built and shipped as part of the Auvetra Labs and Cyber Virtuous product lines</p>
+  <div class="products-grid">
+
+    <article class="product-card">
+      <span class="product-index">01</span>
+      <h3>Presence²</h3>
+      <p class="product-subtitle">Occupancy detection and building automation platform</p>
+      <p class="product-desc">Developed an end-to-end IoT platform for intelligent occupancy detection and building automation using ESP32, mmWave radar, MQTT, AWS IoT Core, and FastAPI, enabling real-time monitoring, automation, and cloud-connected device management.</p>
+      <div class="tags">
+        <span>ESP32</span>
+        <span>mmWave Radar</span>
+        <span>FastAPI</span>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <span class="product-index">02</span>
+      <h3>mmWave Radar Presence System</h3>
+      <p class="product-subtitle">Multi-target sensing with OTA updates, V1 and V2</p>
+      <p class="product-desc">Designed and developed an ESP32-based radar presence sensor featuring multi-target tracking, occupancy state management, zone configuration, OTA firmware updates, and integration with AWS IoT Core, Home Assistant, and Amazon Alexa.</p>
+      <div class="tags">
+        <span>ESP32</span>
+        <span>mmWave Radar</span>
+        <span>AWS IoT Core</span>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <span class="product-index">03</span>
+      <h3>Presence² Mobile Control App</h3>
+      <p class="product-subtitle">Provisioning and remote control for Presence² devices</p>
+      <p class="product-desc">Developed a mobile application for provisioning, configuring, and managing Presence² IoT devices, covering device onboarding, real-time control and remote configuration.</p>
+      <div class="tags">
+        <span>Mobile App</span>
+        <span>Device Provisioning</span>
+        <span>IoT</span>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <span class="product-index">04</span>
+      <h3>Industrial Power Factor Correction System</h3>
+      <p class="product-subtitle">LAN-based energy monitoring and automated correction</p>
+      <p class="product-desc">Developed a LAN-based industrial energy management platform using Raspberry Pi, Modbus RTU/RS-485, Node.js, and InfluxDB to monitor electrical parameters and automate capacitor bank switching for power factor correction.</p>
+      <div class="tags">
+        <span>Raspberry Pi</span>
+        <span>Modbus RTU</span>
+        <span>InfluxDB</span>
+      </div>
+    </article>
+
+  </div>
 </section>
 
 <section id="experience" class="section">
@@ -428,31 +455,31 @@
 </section>
 
 <section id="process" class="section">
-  <h2 class="section-title">Engineering Process</h2>
-  <p class="process-subtitle">A structured approach to designing reliable, scalable, and production-ready IoT systems.</p>
+  <h2 class="section-title">Engineering process</h2>
+  <p class="section-lede">How I take an IoT system from the first requirement to production</p>
   <div class="process-grid">
     <div class="process-item">
       <span class="process-number">01</span>
       <h3>Analyze</h3>
-      <p class="process-tagline">Understand the Problem</p>
+      <p class="process-tagline">Understand the problem</p>
       <p>Every project starts by understanding the requirements, constraints, and the real problem to solve. I focus on defining clear objectives before selecting technologies or designing the solution.</p>
     </div>
     <div class="process-item">
       <span class="process-number">02</span>
       <h3>Design</h3>
-      <p class="process-tagline">Build the System Architecture</p>
+      <p class="process-tagline">Build the system architecture</p>
       <p>I design the complete system, from hardware and firmware to communication protocols, cloud infrastructure, and data flow, ensuring the solution is scalable, reliable, and maintainable.</p>
     </div>
     <div class="process-item">
       <span class="process-number">03</span>
       <h3>Develop</h3>
-      <p class="process-tagline">Implement &amp; Integrate</p>
-      <p>I build and integrate every component of the system, including embedded firmware, sensors, connectivity, cloud services, and user interfaces into a seamless solution.</p>
+      <p class="process-tagline">Implement and integrate</p>
+      <p>I build and integrate every component of the system, including embedded firmware, sensors, connectivity, cloud services, and user interfaces, into one working system.</p>
     </div>
     <div class="process-item">
       <span class="process-number">04</span>
       <h3>Validate</h3>
-      <p class="process-tagline">Test, Optimize &amp; Deploy</p>
+      <p class="process-tagline">Test, optimize and deploy</p>
       <p>I validate the system under real-world conditions, optimize performance and reliability, and prepare the solution for production deployment.</p>
     </div>
   </div>
@@ -462,61 +489,65 @@
   <h2 class="section-title">Skills</h2>
   <div class="skills-grid">
     <div class="skill-category">
-      <h3>Hardware & Platforms</h3>
+      <h3>Programming languages</h3>
       <ul class="skill-list">
-        <li>ESP32 / ESP8266</li>
+        <li>C</li>
+        <li>C++</li>
+        <li>Python</li>
+      </ul>
+    </div>
+    <div class="skill-category">
+      <h3>Embedded systems</h3>
+      <ul class="skill-list">
+        <li>ESP32</li>
         <li>STM32</li>
-        <li>Silicon Labs</li>
+        <li>Raspberry Pi</li>
         <li>Arduino</li>
-        <li>Sensors & Actuators</li>
-        <li>Radar Modules</li>
+        <li>ESP-IDF / PlatformIO</li>
+        <li>FreeRTOS</li>
       </ul>
     </div>
     <div class="skill-category">
-      <h3>Computer Vision</h3>
+      <h3>Computer vision and AI</h3>
       <ul class="skill-list">
+        <li>OpenCV</li>
         <li>YOLO</li>
-        <li>MobileNet SSD</li>
-        <li>Real-Time Inference</li>
+        <li>Object detection</li>
+        <li>Edge AI</li>
+        <li>TensorFlow Lite</li>
       </ul>
     </div>
     <div class="skill-category">
-      <h3>Protocols & Cloud</h3>
+      <h3>Protocols and cloud</h3>
       <ul class="skill-list">
         <li>MQTT</li>
-        <li>BLE</li>
-        <li>AWS</li>
-        <li>Industrial Protocols</li>
+        <li>BLE / Zigbee</li>
+        <li>Wi-Fi / HTTP(S) / TCP-IP</li>
+        <li>UART / SPI / I2C</li>
+        <li>AWS IoT Core</li>
+        <li>AWS Lambda / DynamoDB</li>
+        <li>FastAPI / REST APIs</li>
       </ul>
     </div>
     <div class="skill-category">
-      <h3>Languages & Tools</h3>
+      <h3>Databases and tools</h3>
       <ul class="skill-list">
-        <li>C / C++</li>
-        <li>Python</li>
-        <li>ESP-IDF</li>
-        <li>PlatformIO</li>
+        <li>PostgreSQL</li>
+        <li>MySQL / SQLite</li>
+        <li>Docker</li>
         <li>Git & GitHub</li>
         <li>Linux</li>
-      </ul>
-    </div>
-    <div class="skill-category">
-      <h3>Web &amp; App Development</h3>
-      <ul class="skill-list">
-        <li>Full-Stack Development</li>
-        <li>Web Development</li>
-        <li>Mobile App Development</li>
-        <li>Flutter</li>
+        <li>Postman / NGINX</li>
       </ul>
     </div>
   </div>
 </section>
 
 <section id="contact" class="section alt-bg">
-  <h2 class="section-title">Get In Touch</h2>
+  <h2 class="section-title">Get in touch</h2>
   <div class="contact-content">
     <div class="contact-info">
-      <p>I'm open to new opportunities and collaborations. Feel free to reach out!</p>
+      <p>I'm open to new opportunities and collaborations. Email is the quickest way to reach me.</p>
       <ul class="contact-links">
         <!-- EDIT ME: replace with your real email and links -->
         <li><a href="mailto:mariyanenot1802@gmail.com">mariyanenot1802@gmail.com</a></li>
@@ -534,7 +565,7 @@
       <label for="message">Message</label>
       <textarea id="message" name="message" rows="5" required></textarea>
 
-      <button type="submit" class="btn-primary">Send Message</button>
+      <button type="submit" class="btn-primary">Send message</button>
       <p class="form-note" id="form-note"></p>
     </form>
   </div>

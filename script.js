@@ -163,6 +163,6 @@ const formNote = document.getElementById('form-note');
 
 form.addEventListener('submit', (e) => {
   e.preventDefault();
-  formNote.textContent = 'Thanks for reaching out! This form is not yet connected to an email service.';
+  formNote.textContent = 'Thanks. This form is not connected to email yet, so please write to mariyanenot1802@gmail.com directly.';
   form.reset();
 });
