@@ -3,578 +3,733 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mariya Nenot R | IoT Engineer</title>
+<title>Mariya Nenot R, embedded and IoT engineer</title>
+<meta name="description" content="Mariya Nenot R builds presence-sensing IoT products and the software around them, from firmware and circuit boards to the cloud, in Coimbatore, India.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Chakra+Petch:wght@600&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="navbar">
-  <div class="nav-container">
-    <a href="#home" class="logo"><span class="logo-badge">MN</span> Mariya Nenot R</a>
-    <nav>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#process">Process</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <a href="#contact" class="btn-nav-cta">Let's connect</a>
-    <button class="menu-toggle" aria-label="Toggle menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="mat">
+<div class="ruler ruler--top" aria-hidden="true"></div>
+<div class="ruler ruler--left" aria-hidden="true"></div>
+<div class="ruler-mark ruler-mark--x" aria-hidden="true"><span></span></div>
+<div class="ruler-mark ruler-mark--y" aria-hidden="true"><span></span></div>
+
+<header class="nav">
+  <div class="container nav__row">
+    <a class="wordmark" href="#main" aria-label="Mariya Nenot R, back to top">Mariya Nenot R</a>
+    <div class="nav__tools">
+      <span class="nav__clock num" hidden>Coimbatore <time class="nav__time">00:00</time> IST</span>
+      <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+      <a class="nav__action" href="mailto:mariyanenot1802@gmail.com">Email me</a>
+    </div>
   </div>
 </header>
 
-<section id="home" class="hero">
-  <div class="hero-inner">
-    <div class="hero-visual">
-      <svg class="iot-diagram" viewBox="0 0 320 320" role="img" aria-label="Diagram of a connected IoT device linked to cloud, sensor, wireless, firmware, security, and power nodes at varying distances">
-        <path id="link-cloud" class="link dash-1" d="M160,160 L148,40"></path>
-        <path id="link-wifi" class="link dash-2" d="M160,160 L224,83"></path>
-        <path id="link-sensor" class="link dash-4" d="M160,160 L233,221"></path>
-        <path id="link-firmware" class="link dash-5" d="M160,160 L149,290"></path>
-        <path id="link-security" class="link dash-7" d="M160,160 L31,171"></path>
-        <path id="link-battery" class="link dash-8" d="M160,160 L72,86"></path>
+<main id="main">
 
-        <circle class="pulse pulse-cloud" r="4">
-          <animateMotion dur="3.2s" repeatCount="indefinite" begin="0s"><mpath href="#link-cloud"></mpath></animateMotion>
-        </circle>
-        <circle class="pulse pulse-wifi" r="3.5">
-          <animateMotion dur="2.6s" repeatCount="indefinite" begin="0.3s"><mpath href="#link-wifi"></mpath></animateMotion>
-        </circle>
-        <circle class="pulse pulse-sensor" r="4.5">
-          <animateMotion dur="2s" repeatCount="indefinite" begin="0.9s"><mpath href="#link-sensor"></mpath></animateMotion>
-        </circle>
-        <circle class="pulse pulse-firmware" r="4">
-          <animateMotion dur="2.8s" repeatCount="indefinite" begin="1.2s"><mpath href="#link-firmware"></mpath></animateMotion>
-        </circle>
-        <circle class="pulse pulse-security" r="3.5">
-          <animateMotion dur="2.6s" repeatCount="indefinite" begin="1.8s"><mpath href="#link-security"></mpath></animateMotion>
-        </circle>
-        <circle class="pulse pulse-battery" r="4.5">
-          <animateMotion dur="2.8s" repeatCount="indefinite" begin="2.1s"><mpath href="#link-battery"></mpath></animateMotion>
-        </circle>
+  <!-- Hero: Index posture. The head block on four columns, the register of builds on eight. -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <svg class="doodle doodle--mark" viewBox="0 0 120 120" style="--x:6rem;--y:26.5rem;--w:7rem;--doodle-delay:2.6s" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M60 12 C 88 12, 108 32, 108 60 C 108 86, 90 106, 62 108"/><path pathLength="1" style="--i:2" d="M48 107 C 26 102, 12 82, 12 60 C 12 36, 30 16, 52 13"/><path pathLength="1" style="--i:3" d="M60 20 C 82 21, 99 38, 100 60 C 100 80, 86 98, 66 100"/><circle pathLength="1" style="--i:4" cx="104" cy="96" r="4"/></g></svg>
+      <div class="hero__head">
+        <h1 id="hero-title" class="rise"><span class="appear appear--mask" style="--d:0.1s">Embedded systems for the connected world</span></h1>
+        <p class="lead appear appear--soft" style="--d:0.5s">I build IoT hardware, firmware and the software around it.</p>
+        <div class="hero__actions">
+          <a class="btn appear appear--btn" style="--d:0.65s" href="mailto:mariyanenot1802@gmail.com">Email me</a>
+          <a class="btn btn--quiet appear appear--side" style="--d:0.78s" href="#work">See my work</a>
+        </div>
+      </div>
 
-        <g class="node node-cloud" transform="translate(148,40)">
-          <g class="node-inner">
-            <circle r="26"></circle>
-            <g transform="scale(0.93) translate(-12,-12)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
-            </g>
-          </g>
-        </g>
-
-        <g class="node node-wifi" transform="translate(224,83)">
-          <g class="node-inner">
-            <circle r="20"></circle>
-            <g transform="scale(0.71) translate(-12,-12)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
-              <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
-              <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
-              <line x1="12" y1="20" x2="12.01" y2="20"></line>
-            </g>
-          </g>
-        </g>
-
-        <g class="node node-sensor" transform="translate(233,221)">
-          <g class="node-inner">
-            <circle r="32"></circle>
-            <g transform="scale(1.14) translate(-12,-12)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-            </g>
-          </g>
-        </g>
-
-        <g class="node node-firmware" transform="translate(149,290)">
-          <g class="node-inner">
-            <circle r="24"></circle>
-            <g transform="scale(0.86) translate(-12,-12)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="16 18 22 12 16 6"></polyline>
-              <polyline points="8 6 2 12 8 18"></polyline>
-            </g>
-          </g>
-        </g>
-
-        <g class="node node-security" transform="translate(31,171)">
-          <g class="node-inner">
-            <circle r="20"></circle>
-            <g transform="scale(0.71) translate(-12,-12)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-            </g>
-          </g>
-        </g>
-
-        <g class="node node-battery" transform="translate(72,86)">
-          <g class="node-inner">
-            <circle r="28"></circle>
-            <g transform="scale(1) translate(-12,-12)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-            </g>
-          </g>
-        </g>
-
-        <g class="node node-hub" transform="translate(160,160)">
-          <g class="node-inner">
-            <circle r="38"></circle>
-            <g transform="scale(1.35) translate(-12,-12)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
-              <rect x="9" y="9" width="6" height="6"></rect>
-              <line x1="9" y1="1" x2="9" y2="4"></line>
-              <line x1="15" y1="1" x2="15" y2="4"></line>
-              <line x1="9" y1="20" x2="9" y2="23"></line>
-              <line x1="15" y1="20" x2="15" y2="23"></line>
-              <line x1="20" y1="9" x2="23" y2="9"></line>
-              <line x1="20" y1="14" x2="23" y2="14"></line>
-              <line x1="1" y1="9" x2="4" y2="9"></line>
-              <line x1="1" y1="14" x2="4" y2="14"></line>
-            </g>
-          </g>
-        </g>
+      <div class="notes-wrap">
+      <svg class="doodle doodle--note" viewBox="0 0 170 100" style="--x:-7.5rem;--y:17rem;--w:10.5rem;--doodle-delay:2.2s" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M64 78 C 100 82, 132 60, 150 22"/><path pathLength="1" style="--i:2" d="M138 28 L151 20 L153 36"/></g><text x="0" y="92">drag me</text></svg>
+      <svg class="doodle doodle--bit" viewBox="0 0 110 90" style="--x:auto;--r:1rem;--y:-6.5rem;--w:7rem;--doodle-delay:2.4s" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M30 86 V34"/><path pathLength="1" style="--i:2" d="M18 86 H42"/><path pathLength="1" style="--i:3" d="M30 34 L20 14 M30 34 L40 14 M22 18 H38"/><path pathLength="1" style="--i:4" d="M52 34 C 58 40, 58 50, 52 56"/><path pathLength="1" style="--i:5" d="M62 26 C 72 38, 72 52, 62 64"/><path pathLength="1" style="--i:6" d="M72 18 C 86 34, 86 56, 72 72"/></g><text x="58" y="88">2.4 GHz</text></svg>
+      <svg class="sketch-defs" width="0" height="0" aria-hidden="true" focusable="false">
+        <filter id="pencil" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/>
+        </filter>
       </svg>
-    </div>
-    <div class="hero-content">
-      <p class="hero-eyebrow">Embedded &amp; IoT engineer &middot; Coimbatore, India</p>
-      <h1>Engineering embedded systems for the connected world</h1>
-      <p class="hero-tagline">
-        I design and build presence-sensing IoT products, combining embedded firmware,
-        computer vision and wireless communication to help spaces
-        run only when people are actually in them. My focus is building reliable, production-ready
-        connected products end to end, from embedded hardware to cloud dashboards.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn-primary">Explore projects</a>
-        <a href="#contact" class="btn-secondary">Let's connect</a>
-        <div class="hero-social">
-          <!-- EDIT ME: replace with your real links -->
-          <a href="https://github.com/your-username" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .31.21.67.8.56C20.71 21.38 24 17.07 24 12c0-6.27-5.23-11.5-12-11.5Z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/mariya-nenot-1802sha/" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.55V9h3.57v11.45Z"/></svg>
-          </a>
-          <a href="mailto:mariyanenot1802@gmail.com" aria-label="Email">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.2.5 7.3 5.84a.8.8 0 0 0 1 0L19.8 6H4.2ZM20 7.7l-6.98 5.58a2.3 2.3 0 0 1-2.87 0L3.17 7.7v10.8H20V7.7Z"/></svg>
-          </a>
-        </div>
+      <ul class="notes" aria-label="Sketches from my desk">
+        <li class="note note--yellow note--sketch appear appear--drop" style="--d:0.85s">
+          <span class="note__title">Electronics</span>
+          <svg class="note__sketch" viewBox="0 0 200 140" role="img" aria-label="Schematic of an ESP32 driving an LED through a 330 ohm resistor on GPIO 4">
+            <g filter="url(#pencil)">
+              <rect pathLength="1" style="--i:1" x="18" y="34" width="58" height="72" rx="3"/>
+              <path pathLength="1" style="--i:2" d="M47 34 V18 M39 18 H55"/>
+              <path pathLength="1" style="--i:3" d="M76 52 H98"/>
+              <path pathLength="1" style="--i:4" d="M98 52 L102 44 L108 60 L114 44 L120 60 L126 44 L130 52 H150 V64"/>
+              <path pathLength="1" style="--i:5" d="M140 64 H160 L150 80 Z"/>
+              <path pathLength="1" style="--i:6" d="M140 80 H160"/>
+              <path pathLength="1" style="--i:7" d="M162 66 L172 58 M168 58 H172 V62 M164 74 L174 66 M170 66 H174 V70"/>
+              <path pathLength="1" style="--i:8" d="M150 80 V108 M138 108 H162 M143 114 H157 M148 120 H152"/>
+              <path pathLength="1" style="--i:9" d="M76 70 H86 M76 88 H86"/>
+            </g>
+            <text x="47" y="76" text-anchor="middle">ESP32</text>
+            <text x="58" y="16">3V3</text>
+            <text x="89" y="68">IO4</text>
+            <text x="102" y="34">330Ω</text>
+            <text x="160" y="98">LED</text>
+          </svg>
+        </li>
+        <li class="note note--blue note--photo appear appear--drop" style="--d:0.97s">
+          <img class="note__photo" src="assets/portrait.webp" width="560" height="560" alt="Portrait of Mariya Nenot R">
+          <span class="note__title">M-Nenot Coimbatore</span>
+        </li>
+        <li class="note note--green note--sketch appear appear--drop" style="--d:1.09s">
+          <span class="note__title">Enclosure, mm</span>
+          <svg class="note__sketch" viewBox="0 0 200 140" role="img" aria-label="Top view drawing of a sensor enclosure, 60 by 40 millimetres, with four 3 millimetre mounting holes">
+            <g filter="url(#pencil)">
+              <rect pathLength="1" style="--i:1" x="34" y="28" width="112" height="72" rx="8"/>
+              <circle pathLength="1" style="--i:2" cx="46" cy="40" r="4"/><circle pathLength="1" style="--i:3" cx="134" cy="40" r="4"/>
+              <circle pathLength="1" style="--i:4" cx="46" cy="88" r="4"/><circle pathLength="1" style="--i:5" cx="134" cy="88" r="4"/>
+              <rect pathLength="1" style="--i:6" x="74" y="52" width="32" height="24" rx="3"/>
+              <path class="sk-dash" d="M24 64 H156 M90 18 V110"/>
+              <path pathLength="1" style="--i:7" d="M34 104 V122 M146 104 V122 M34 116 H146 M34 116 L41 113 M34 116 L41 119 M146 116 L139 113 M146 116 L139 119"/>
+              <path pathLength="1" style="--i:8" d="M150 28 H168 M150 100 H168 M162 28 V100 M162 28 L159 35 M162 28 L165 35 M162 100 L159 93 M162 100 L165 93"/>
+              <path pathLength="1" style="--i:9" d="M43 37 L30 16 H12"/>
+            </g>
+            <text x="90" y="133" text-anchor="middle">60</text>
+            <text x="176" y="68" text-anchor="middle">40</text>
+            <text x="0" y="12">Ø3 ×4</text>
+          </svg>
+        </li>
+        <li class="note note--pink note--sketch appear appear--drop" style="--d:1.21s">
+          <span class="note__title">Power factor</span>
+          <svg class="note__sketch" viewBox="0 0 200 140" role="img" aria-label="Single line diagram of a 415 volt supply feeding a motor, with a switched capacitor bank for power factor correction">
+            <g filter="url(#pencil)">
+              <circle pathLength="1" style="--i:1" cx="30" cy="52" r="16"/>
+              <path pathLength="1" style="--i:2" d="M20 52 C24 42, 28 42, 30 52 S36 62, 40 52"/>
+              <path pathLength="1" style="--i:3" d="M46 52 H186"/>
+              <path pathLength="1" style="--i:4" d="M88 52 V80"/>
+              <circle pathLength="1" style="--i:5" cx="88" cy="94" r="14"/>
+              <path pathLength="1" style="--i:6" d="M150 52 V66 M150 66 L162 80 M150 84 V94"/>
+              <path pathLength="1" style="--i:7" d="M136 94 H164 M136 102 H164"/>
+              <path pathLength="1" style="--i:8" d="M150 102 V114 M140 114 H160 M144 119 H156 M148 124 H152"/>
+            </g>
+            <text x="88" y="100" text-anchor="middle" class="sk-big">M</text>
+            <text x="30" y="88" text-anchor="middle">415 V</text>
+            <text x="170" y="100">C</text>
+            <text x="108" y="32" class="sk-mark">PF 0.98</text>
+          </svg>
+        </li>
+        <li class="note note--orange appear appear--drop" style="--d:1.33s">
+          <span class="note__title">Bench notes</span>
+          <ul class="note__list note__scribble">
+            <li>−80 dBm = in the room</li>
+            <li>RFID on GPIO 4</li>
+            <li class="is-done">flash OTA v2.1</li>
+            <li class="is-todo">order ESP32s</li>
+          </ul>
+        </li>
+      </ul>
       </div>
-      <div class="hero-stats">
-        <div class="stat">
-          <span class="stat-num">Embedded systems</span>
-          <span class="stat-label">ESP32 &middot; STM32 &middot; firmware</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">Computer vision</span>
-          <span class="stat-label">YOLO &middot; OpenCV &middot; edge AI</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">Cloud and connectivity</span>
-          <span class="stat-label">AWS IoT Core &middot; MQTT &middot; BLE</span>
-        </div>
+    </div>
+  </section>
+
+  <!-- About: who builds these -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="container about__grid">
+      <svg class="doodle doodle--bit" viewBox="0 0 130 130" style="--x:4rem;--y:8.5rem;--w:8rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><rect pathLength="1" style="--i:1" x="30" y="30" width="70" height="70" rx="4"/><path pathLength="1" style="--i:2" d="M58 30 A 7 7 0 0 0 72 30"/><path pathLength="1" style="--i:3" d="M30 42 H16 M30 56 H16 M30 70 H16 M30 84 H16 M100 42 H114 M100 56 H114 M100 70 H114 M100 84 H114"/><path pathLength="1" style="--i:4" d="M42 30 V16 M56 30 V16 M70 30 V16 M84 30 V16 M42 100 V114 M56 100 V114 M70 100 V114 M84 100 V114"/></g><text x="65" y="72" text-anchor="middle">MCU</text></svg>
+      <svg class="doodle doodle--bit" viewBox="0 0 100 100" style="--x:15rem;--y:14rem;--w:5.5rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><circle pathLength="1" style="--i:1" cx="50" cy="50" r="26"/><circle pathLength="1" style="--i:2" cx="50" cy="50" r="9"/><path pathLength="1" style="--i:3" d="M50 14 V24 M50 76 V86 M14 50 H24 M76 50 H86 M24 24 L31 31 M69 69 L76 76 M76 24 L69 31 M24 76 L31 69"/></g></svg>
+      <svg class="doodle doodle--note" viewBox="0 0 210 70" style="--x:4rem;--y:21rem;--w:12rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M10 20 V44 M190 20 V44 M10 32 H190"/><path pathLength="1" style="--i:2" d="M10 32 L18 28 M10 32 L18 36 M190 32 L182 28 M190 32 L182 36"/></g><text x="80" y="24">42 mm</text><text x="70" y="64">check this</text></svg>
+      <h2 id="about-title">Who builds these?</h2>
+      <div class="about__body">
+        <p class="about__lead">I am an embedded and IoT systems engineer at Auvetra Labs in Coimbatore. We help buildings use energy only when people are in them, by sensing presence with radar, computer vision and Bluetooth.</p>
+        <p>I write ESP32 firmware, connect devices to AWS over MQTT, and link them to building systems through industrial protocols like BACnet. Before embedded work I trained object detection models, and before that I worked with data. I also build software, like Qubit One, the task tracker and CRM we run our office on, which I connected to Claude through an MCP server, and full systems like Flow Track, an RFID resource manager for coir factories.</p>
+        <p>Auvetra Labs is recognised by DPIIT, backed by grants from MeitY Startup Hub and EDII-TN, and part of the NVIDIA Inception Program.</p>
       </div>
     </div>
-  </div>
-  <div class="tools-strip">
-    <p class="tools-strip-label">Tools I work with</p>
-    <div class="tools-strip-list">
-      <span>ESP32</span>
-      <span>STM32</span>
-      <span>Raspberry Pi</span>
-      <span>Arduino</span>
-      <span>ESP-IDF</span>
-      <span>PlatformIO</span>
-      <span>FreeRTOS</span>
-      <span>Embedded C / C++</span>
-      <span>Python</span>
-      <span>MQTT</span>
-      <span>BLE</span>
-      <span>Zigbee</span>
-      <span>RTSP</span>
-      <span>AWS IoT Core</span>
-      <span>AWS Lambda</span>
-      <span>DynamoDB</span>
-      <span>FastAPI</span>
-      <span>OpenCV</span>
-      <span>YOLO</span>
-      <span>TensorFlow Lite</span>
-      <span>Edge AI</span>
-      <span>Docker</span>
-      <span>Git</span>
-      <span>Linux</span>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section id="about" class="section">
-  <h2 class="section-title">My story</h2>
-  <div class="about-content">
-    <div class="about-text">
-      <p class="section-subtitle">Learning fast, building faster</p>
-      <p>
-        I started as a Data Analyst intern at HCLTech while finishing my Bachelor's in Information
-        Technology with Data Science, learning to find the story hidden in messy data. That
-        curiosity took me to <strong>Cyber Virtuous</strong> just a few months later as a Computer
-        Vision Developer, a completely different discipline that I had to pick up fast, training
-        object-detection models and building real-time inference pipelines with YOLO and MobileNet
-        SSD.
-      </p>
-      <p>
-        As the company grew into <strong>Auvetra Labs</strong>, I co-founded it alongside people
-        who believed in the same mission, making buildings smarter and more energy efficient
-        through presence-sensing. Radar, computer vision and BLE all detect when a room is
-        actually occupied. We've since earned DPIIT recognition, grants from MeitY Startup Hub and
-        EDII-TN, and a place in the NVIDIA Inception Program.
-      </p>
-      <p>
-        Radar-based presence detection runs on embedded hardware, so as we built that line out, I
-        moved from computer vision into embedded systems and firmware development, another new
-        domain that I learned on the job in months rather than years. Today, as our Embedded and
-        IoT Systems Engineer, I build the automation and edge-AI layer that ties it all together,
-        including ESP32 firmware, AWS and MQTT, and industrial protocols for connecting to building systems.
-      </p>
-      <p>
-        Every step has meant walking into a domain I didn't know yet and getting comfortable in it
-        fast, first data, then vision, then embedded systems. The goal has stayed the same, turning
-        real-world signal into something reliable that quietly helps people, without them ever
-        having to think about it.
-      </p>
-    </div>
-  </div>
-</section>
 
-<section id="projects" class="section projects-pin">
- <div class="projects-sticky">
-  <div class="projects-header">
-    <h2 class="projects-heading">Projects</h2>
-  </div>
-
-  <div class="projects-carousel">
-    <div class="projects-track">
-
-      <article class="project-slide">
-        <div class="project-slide-body">
-          <h3>BLE Presence Tracking System</h3>
-          <p class="project-subtitle">Real-time occupancy awareness over Bluetooth Low Energy</p>
-          <p class="project-desc">Built a Bluetooth Low Energy (BLE) presence detection solution using ESP-IDF and FreeRTOS with RSSI and UUID-based tracking, integrated with MQTT, AWS IoT Core, and Amazon Alexa for real-time occupancy awareness and smart automation.</p>
-          <div class="tags">
-            <span>BLE</span>
-            <span>MQTT</span>
-            <span>AWS IoT Core</span>
+  <!-- The work: every build in one list, one open at a time -->
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="container">
+      <svg class="doodle doodle--note" viewBox="0 0 170 90" style="--x:auto;--r:2.4rem;--y:4.6rem;--w:9rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M84 22 C 120 14, 150 30, 152 74"/><path pathLength="1" style="--i:2" d="M144 64 L152 78 L160 64"/></g><text x="0" y="30">open one</text></svg>
+      <div class="head-split">
+        <h2 id="work-title">What have I built?</h2>
+        <p class="lead">Products for Auvetra Labs and Cyber Virtuous, and my own projects. Open one to see how it works.</p>
+      </div>
+      <div class="projects">
+        <details class="proj" id="ble" name="project">
+          <summary class="proj__head">
+            <span class="proj__no num">DWG-01<span class="proj__rev">Rev A</span></span>
+            <span class="proj__title"><span class="proj__name">BLE presence tracker</span><span class="proj__sub">Room occupancy from Bluetooth signal strength</span><span class="rssi" aria-hidden="true" hidden><span class="rssi__bars"><i></i><i></i><i></i><i></i></span><span class="rssi__val num">−95 dBm</span><span class="rssi__state">away</span></span></span>
+            <span class="proj__stack">ESP-IDF, FreeRTOS, AWS IoT Core</span>
+            <span class="proj__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="proj__body">
+            <p class="proj__desc">A doorway sensor that detects phones over Bluetooth and reports room occupancy to the building.</p>
+            <div class="case__body">
+        <div class="case__boards">
+          <div class="board-wrap">
+            <figure class="fig board" data-slot="board-front" data-alt="The sensor board, front" data-kind="product">
+              <img src="assets/BLE-Tracking-img3.jpeg" width="438" height="627" alt="Front of the sensor board" loading="lazy">
+            </figure>
+            <ul class="callouts" aria-hidden="true">
+              <li style="--px:55%;--py:37%"><span>USB-A plug</span></li>
+              <li style="--px:57.5%;--py:64.5%"><span>ESP32</span></li>
+              <li class="callout--left" style="--px:41%;--py:76%"><span>Prototype pads</span></li>
+              <li style="--px:68.5%;--py:81.5%"><span>Button</span></li>
+            </ul>
+            <div class="chalk-dim" aria-hidden="true"><span>front</span></div>
           </div>
-          <div class="project-links">
-            <a href="#" target="_blank" rel="noopener">Live demo</a>
-            <a href="#" target="_blank" rel="noopener">GitHub</a>
+          <div class="board-wrap">
+            <figure class="fig board" data-slot="board-back" data-alt="The sensor board, back" data-kind="product">
+              <img src="assets/BLE-Tracking-img4.jpeg" width="487" height="700" alt="Back of the sensor board" loading="lazy">
+            </figure>
+            <div class="chalk-dim" aria-hidden="true"><span>back</span></div>
           </div>
         </div>
-        <div class="project-slide-gallery">
-          <img src="assets/BLE-Tracking-img3.jpeg" alt="Custom BLE presence sensor PCB, front view" class="project-slide-gallery-img">
-          <img src="assets/BLE-Tracking-img4.jpeg" alt="Custom BLE presence sensor PCB, back view" class="project-slide-gallery-img">
-          <img src="assets/BLE-Tracking-img2.jpeg" alt="App dashboard showing the office room detected as present via BLE signal" class="project-slide-gallery-img">
-          <img src="assets/BLE-Tracking-img1.jpeg" alt="Calibration screen for setting the BLE presence detection RSSI threshold" class="project-slide-gallery-img">
-          <img src="assets/BLE-Tracking-img5.jpeg" alt="Amazon Alexa app showing a motion detected notification from the office sensor" class="project-slide-gallery-img">
-        </div>
-      </article>
 
-      <article class="project-slide">
-        <div class="project-slide-body">
-          <h3>AWS IoT Device Management Platform</h3>
-          <p class="project-subtitle">Secure device provisioning and remote monitoring</p>
-          <p class="project-desc">Built a cloud-based device management system using AWS IoT Core, Lambda, DynamoDB, and MQTT for secure device provisioning, telemetry, and remote monitoring.</p>
-          <div class="tags">
-            <span>AWS IoT Core</span>
-            <span>Lambda</span>
-            <span>DynamoDB</span>
+        <dl class="spec">
+          <div><dt>Firmware</dt><dd>ESP-IDF on FreeRTOS</dd></div>
+          <div><dt>Detection</dt><dd>RSSI and UUID matching</dd></div>
+          <div><dt>Threshold</dt><dd><span class="num">−80&nbsp;dBm</span>, set at the doorway</dd></div>
+          <div><dt>Messaging</dt><dd>MQTT to AWS IoT Core</dd></div>
+          <div><dt>Automation</dt><dd>Amazon Alexa routines</dd></div>
+        </dl>
+      </div>
+
+      <ol class="screens">
+        <li>
+          <figure class="fig screen screen--light" data-slot="screen-room" data-alt="App home screen, the office marked present" data-kind="product">
+            <img src="assets/BLE-Tracking-img2.jpeg" width="1080" height="2408" alt="App screen showing the office as present at minus 45 dBm" loading="lazy" style="object-position: 50% 7%">
+          </figure>
+          <p class="caption">The app marks the office present</p>
+        </li>
+        <li>
+          <figure class="fig screen screen--light" data-slot="screen-calibrate" data-alt="Calibration sheet with the signal gauge" data-kind="product">
+            <img src="assets/BLE-Tracking-img1.jpeg" width="1080" height="2408" alt="Calibration screen reading minus 72 dBm with a minus 80 dBm threshold" loading="lazy" style="object-position: 50% 96%">
+          </figure>
+          <p class="caption">Calibrating the boundary at the doorway</p>
+        </li>
+        <li>
+          <figure class="fig screen" data-slot="screen-alexa" data-alt="Alexa app showing motion detected in the office" data-kind="product">
+            <img src="assets/BLE-Tracking-img5.jpeg" width="1080" height="2408" alt="Alexa app reporting motion detected in the office" loading="lazy" style="object-position: 50% 24%">
+          </figure>
+          <p class="caption">Alexa receives the presence event</p>
+        </li>
+      </ol>
           </div>
-          <div class="project-links">
-            <a href="#" target="_blank" rel="noopener">Live demo</a>
-            <a href="#" target="_blank" rel="noopener">GitHub</a>
+        </details>
+        <details class="proj" id="p02" name="project">
+          <summary class="proj__head">
+            <span class="proj__no num">DWG-02<span class="proj__rev">Rev A</span></span>
+            <span class="proj__title"><span class="proj__name">Presence²</span><span class="proj__sub">Building automation platform</span></span>
+            <span class="proj__stack">ESP32, mmWave radar, MQTT, AWS IoT Core, FastAPI</span>
+            <span class="proj__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="proj__body">
+            <p class="proj__desc">A platform that detects occupancy and automates the building, with real-time monitoring and cloud device management.</p>
           </div>
-        </div>
-        <div class="project-slide-icon">
-          <span class="project-num">02</span>
-        </div>
-      </article>
-
-      <article class="project-slide">
-        <div class="project-slide-body">
-          <h3>AI-Based Edge Presence Detection System</h3>
-          <p class="project-subtitle">Real-time human detection running fully on device</p>
-          <p class="project-desc">Developed a real-time human presence detection system using YOLO, OpenCV, and Raspberry Pi, enabling edge AI inference for intelligent automation applications.</p>
-          <div class="tags">
-            <span>YOLO</span>
-            <span>OpenCV</span>
-            <span>Raspberry Pi</span>
+        </details>
+        <details class="proj" id="p03" name="project">
+          <summary class="proj__head">
+            <span class="proj__no num">DWG-03<span class="proj__rev">Rev B</span></span>
+            <span class="proj__title"><span class="proj__name">mmWave radar presence sensor</span><span class="proj__sub">Versions 1 and 2</span></span>
+            <span class="proj__stack">ESP32, mmWave radar, OTA</span>
+            <span class="proj__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="proj__body">
+            <p class="proj__desc">An ESP32 radar sensor with multi-target tracking, zone setup and OTA firmware updates. It works with AWS IoT Core, Home Assistant and Alexa.</p>
           </div>
-          <div class="project-links">
-            <a href="#" target="_blank" rel="noopener">Live demo</a>
-            <a href="#" target="_blank" rel="noopener">GitHub</a>
+        </details>
+        <details class="proj" id="p04" name="project">
+          <summary class="proj__head">
+            <span class="proj__no num">DWG-04<span class="proj__rev">Rev A</span></span>
+            <span class="proj__title"><span class="proj__name">Presence² mobile app</span><span class="proj__sub">Setup and control for Presence² devices</span></span>
+            <span class="proj__stack">Device provisioning, IoT</span>
+            <span class="proj__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="proj__body">
+            <p class="proj__desc">A mobile app to onboard, configure and control Presence² devices, in real time and remotely.</p>
           </div>
+        </details>
+        <details class="proj" id="p05" name="project">
+          <summary class="proj__head">
+            <span class="proj__no num">DWG-05<span class="proj__rev">Rev A</span></span>
+            <span class="proj__title"><span class="proj__name">Industrial power factor correction</span><span class="proj__sub">Energy monitoring over LAN</span></span>
+            <span class="proj__stack">Raspberry Pi, Modbus RTU, RS-485, Node.js, InfluxDB</span>
+            <span class="proj__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="proj__body">
+            <p class="proj__desc">A controller that reads electrical parameters from a plant and switches capacitor banks automatically to correct power factor.</p>
+          </div>
+        </details>
+        <details class="proj" id="p08" name="project">
+          <summary class="proj__head">
+            <span class="proj__no num">DWG-06<span class="proj__rev">Rev A</span></span>
+            <span class="proj__title"><span class="proj__name">Qubit One</span><span class="proj__sub">Task tracker and CRM for small teams</span></span>
+            <span class="proj__stack">Web app, MCP server for Claude</span>
+            <span class="proj__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="proj__body">
+            <p class="proj__desc">A task tracker and CRM for a small team, with an MCP server so the team can add tasks, update clients and check who is working on what from Claude.</p>
+            <div class="proj__shots">
+              <figure class="fig shot">
+                <img src="assets/projects/qubit-one-tasks.webp" width="1600" height="1000" alt="Qubit One task table with status and priority, names blurred" loading="lazy">
+                <figcaption class="caption">Team tasks, with status and priority (names blurred)</figcaption>
+              </figure>
+              <figure class="fig shot">
+                <img src="assets/projects/qubit-one-workload.webp" width="1600" height="1000" alt="Qubit One workload view of open tasks per person, names blurred" loading="lazy">
+                <figcaption class="caption">Workload, open tasks per person (names blurred)</figcaption>
+              </figure>
+            </div>
+          </div>
+        </details>
+        <details class="proj" id="p09" name="project">
+          <summary class="proj__head">
+            <span class="proj__no num">DWG-07<span class="proj__rev">Rev A</span></span>
+            <span class="proj__title"><span class="proj__name">Flow Track</span><span class="proj__sub">Resource management for coir factories</span></span>
+            <span class="proj__stack">RFID, hardware, firmware, software</span>
+            <span class="proj__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="proj__body">
+            <p class="proj__desc">An RFID system that tracks employees and their work in coir factories, covering the hardware, the firmware and the software.</p>
+            <div class="proj__shots">
+              <figure class="fig shot">
+                <img src="assets/projects/flow-track-dashboard.webp" width="1600" height="1000" alt="Flow Track dashboard with today’s completions, the weekly trend, devices and employee counts" loading="lazy">
+                <figcaption class="caption">The dashboard, live pickup tracking for one factory area</figcaption>
+              </figure>
+              <figure class="fig shot">
+                <img src="assets/projects/flow-track-devices.webp" width="1600" height="1000" alt="Flow Track devices list showing an RFID reader, its area, firmware version and status" loading="lazy">
+                <figcaption class="caption">RFID readers and their status</figcaption>
+              </figure>
+              <figure class="fig shot">
+                <img src="assets/projects/flow-track-firmware.webp" width="1600" height="1000" alt="Flow Track firmware page to upload a build and flash a connected device from the browser" loading="lazy">
+                <figcaption class="caption">Flashing reader firmware from the browser</figcaption>
+              </figure>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- The path: a dimension string over the record -->
+  <section class="path" aria-labelledby="path-title">
+    <div class="container">
+      <svg class="doodle doodle--note" viewBox="0 0 200 90" style="--x:auto;--r:15rem;--y:-8.5rem;--w:10rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M30 10 V40 M12 40 H48 M18 48 H42 M25 56 H35"/><path pathLength="1" style="--i:2" d="M58 34 C 64 30, 70 30, 76 34"/></g><text x="84" y="44">GND first</text></svg>
+      <svg class="doodle doodle--bit" viewBox="0 0 260 90" style="--x:22rem;--y:27rem;--w:14rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M6 60 H20 V20 H56 V60 H80 V20 H116 V60 H140 V20 H176 V60 H200 V20 H236 V60 H254"/><path pathLength="1" style="--i:2" d="M20 74 H56 M20 70 V78 M56 70 V78"/></g><text x="66" y="84">60 %</text><text x="186" y="12">PWM</text></svg>
+      <svg class="doodle doodle--note" viewBox="0 0 300 110" style="--x:auto;--r:2rem;--y:0rem;--w:17rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M8 30 C 30 22, 50 36, 72 26 S 110 34, 120 24"/><path pathLength="1" style="--i:2" d="M8 64 H232"/><path pathLength="1" style="--i:3" d="M8 69 H232"/><path pathLength="1" style="--i:4" d="M150 94 H190"/><path pathLength="1" style="--i:5" d="M182 88 L192 94 L182 100"/></g><text x="8" y="34">P = V × I</text><text x="8" y="58">P = √3 · V · I · cos φ</text><text x="8" y="100">cos φ 0.82</text><text x="198" y="100">0.98</text></svg>
+      <div class="head-split">
+        <h2 id="path-title">How did data lead to firmware?</h2>
+      </div>
+
+      <div class="dim" role="img" aria-label="Career span from December 2024 to now">
+        <span class="dim__end num">Dec 2024</span>
+        <span class="dim__line" aria-hidden="true"></span>
+        <span class="dim__end num">Now</span>
+      </div>
+
+      <ol class="record record--pcb">
+        <li>
+          <span class="record__date num">Dec 2024 to Feb 2025</span>
+          <h3>Data analyst intern</h3>
+          <p>HCLTech, remote.</p>
+        </li>
+        <li>
+          <span class="record__date num">Mar to Apr 2025</span>
+          <h3>Computer vision intern</h3>
+          <p>Cyber Virtuous.</p>
+        </li>
+        <li>
+          <span class="record__date num">Apr to Oct 2025</span>
+          <h3>Computer vision developer</h3>
+          <p>Cyber Virtuous, later Auvetra Labs.</p>
+        </li>
+        <li>
+          <span class="record__date num record__date--now">Oct 2025 to now<svg class="chalk-ring" viewBox="0 0 180 44" preserveAspectRatio="none" aria-hidden="true"><path d="M10 26 C 6 10, 70 3, 128 6 S 182 18, 170 32 S 52 44, 14 32 S 24 12, 46 9"/></svg></span>
+          <h3>Embedded and IoT systems engineer</h3>
+          <p>Auvetra Labs.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Tools as a drawing register on the second sheet -->
+  <section class="tools" aria-labelledby="tools-title">
+    <div class="container tools__grid">
+      <svg class="doodle doodle--bit" viewBox="0 0 200 60" style="--x:4rem;--y:10rem;--w:11rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M6 30 H56 L62 18 L74 42 L86 18 L98 42 L110 18 L122 42 L128 30 H194"/><circle pathLength="1" style="--i:2" cx="6" cy="30" r="3"/><circle pathLength="1" style="--i:3" cx="194" cy="30" r="3"/></g><text x="76" y="12">4k7</text></svg>
+      <svg class="doodle doodle--bit" viewBox="0 0 220 80" style="--x:4rem;--y:16rem;--w:12rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M6 40 H214"/><path pathLength="1" style="--i:2" d="M6 40 C 24 0, 42 0, 60 40 S 96 80, 114 40 S 150 0, 168 40 S 196 72, 210 52"/></g><text x="150" y="78">50 Hz</text></svg>
+      <svg class="doodle doodle--bit" viewBox="0 0 110 90" style="--x:6rem;--y:23rem;--w:6.5rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><circle pathLength="1" style="--i:1" cx="30" cy="44" r="20"/><path pathLength="1" style="--i:2" d="M20 34 L40 54 M40 34 L20 54"/><path pathLength="1" style="--i:3" d="M62 28 L104 62 M70 22 L104 50 M62 40 L98 70 M62 52 L86 72 M78 18 L104 38"/></g><text x="10" y="86">M3</text></svg>
+      <h2 id="tools-title">What runs on the boards?</h2>
+      <table class="register register--tools">
+        <caption class="visually-hidden">Tools and protocols by area</caption>
+        <tbody>
+          <tr><th scope="row">Hardware</th><td>ESP32, STM32, Raspberry Pi, Arduino</td></tr>
+          <tr><th scope="row">Firmware</th><td>C, C++, ESP-IDF, FreeRTOS, PlatformIO</td></tr>
+          <tr><th scope="row">Protocols</th><td>MQTT, BLE, Zigbee, Modbus RTU, UART, SPI, I2C</td></tr>
+          <tr><th scope="row">Vision</th><td>Python, OpenCV, YOLO, TensorFlow Lite</td></tr>
+          <tr><th scope="row">Cloud and data</th><td>AWS IoT Core, Lambda, DynamoDB, FastAPI, InfluxDB, Docker</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- The close: contact details set as a title block -->
+  <section class="close" aria-labelledby="close-title">
+    <div class="container">
+      <svg class="doodle doodle--bit" viewBox="0 0 150 70" style="--x:4rem;--y:22.5rem;--w:10rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M6 36 H62 M62 16 V56 M76 16 V56 M76 36 H144"/></g><text x="48" y="68">100 nF</text></svg>
+      <svg class="doodle doodle--mark" viewBox="0 0 70 140" style="--x:auto;--r:5rem;--y:21.5rem;--w:2.6rem;transform:rotate(-24deg)" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M22 110 V30 C 22 12, 48 12, 48 30 V120 C 48 134, 12 134, 12 120 V40 C 12 30, 30 30, 30 40 V104"/></g></svg>
+      <svg class="doodle doodle--note" viewBox="0 0 180 110" style="--x:auto;--r:10rem;--y:-1rem;--w:10rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M96 30 C 74 40, 52 62, 40 96"/><path pathLength="1" style="--i:2" d="M32 84 L39 100 L52 88"/></g><text x="92" y="30">start here</text></svg>
+      <h2 id="close-title">Where can you reach me?</h2>
+      <div class="title-block">
+        <div class="title-block__cell title-block__cell--wide">
+          <span class="title-block__label">Email</span>
+          <a class="title-block__email" href="mailto:mariyanenot1802@gmail.com">mariyanenot1802@gmail.com</a>
         </div>
-        <div class="project-slide-icon">
-          <span class="project-num">03</span>
+        <div class="title-block__cell">
+          <span class="title-block__label">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/mariya-nenot-1802sha/" target="_blank" rel="noopener">mariya-nenot-1802sha</a>
         </div>
-      </article>
-
-    </div>
-  </div>
-
-  <div class="projects-nav">
-    <div class="projects-dots">
-      <span class="dot active" data-slide="0"></span>
-      <span class="dot" data-slide="1"></span>
-      <span class="dot" data-slide="2"></span>
-    </div>
-    <div class="projects-arrows">
-      <button class="arrow-btn" id="projects-prev" aria-label="Previous project"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
-      <button class="arrow-btn" id="projects-next" aria-label="Next project"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
-    </div>
-  </div>
- </div>
-</section>
-
-<section id="products" class="section">
-  <h2 class="section-title">Products delivered</h2>
-  <p class="section-lede">Selected products built and shipped as part of the Auvetra Labs and Cyber Virtuous product lines</p>
-  <div class="products-grid">
-
-    <article class="product-card">
-      <span class="product-index">01</span>
-      <h3>Presence²</h3>
-      <p class="product-subtitle">Occupancy detection and building automation platform</p>
-      <p class="product-desc">Developed an end-to-end IoT platform for intelligent occupancy detection and building automation using ESP32, mmWave radar, MQTT, AWS IoT Core, and FastAPI, enabling real-time monitoring, automation, and cloud-connected device management.</p>
-      <div class="tags">
-        <span>ESP32</span>
-        <span>mmWave Radar</span>
-        <span>FastAPI</span>
-      </div>
-    </article>
-
-    <article class="product-card">
-      <span class="product-index">02</span>
-      <h3>mmWave Radar Presence System</h3>
-      <p class="product-subtitle">Multi-target sensing with OTA updates, V1 and V2</p>
-      <p class="product-desc">Designed and developed an ESP32-based radar presence sensor featuring multi-target tracking, occupancy state management, zone configuration, OTA firmware updates, and integration with AWS IoT Core, Home Assistant, and Amazon Alexa.</p>
-      <div class="tags">
-        <span>ESP32</span>
-        <span>mmWave Radar</span>
-        <span>AWS IoT Core</span>
-      </div>
-    </article>
-
-    <article class="product-card">
-      <span class="product-index">03</span>
-      <h3>Presence² Mobile Control App</h3>
-      <p class="product-subtitle">Provisioning and remote control for Presence² devices</p>
-      <p class="product-desc">Developed a mobile application for provisioning, configuring, and managing Presence² IoT devices, covering device onboarding, real-time control and remote configuration.</p>
-      <div class="tags">
-        <span>Mobile App</span>
-        <span>Device Provisioning</span>
-        <span>IoT</span>
-      </div>
-    </article>
-
-    <article class="product-card">
-      <span class="product-index">04</span>
-      <h3>Industrial Power Factor Correction System</h3>
-      <p class="product-subtitle">LAN-based energy monitoring and automated correction</p>
-      <p class="product-desc">Developed a LAN-based industrial energy management platform using Raspberry Pi, Modbus RTU/RS-485, Node.js, and InfluxDB to monitor electrical parameters and automate capacitor bank switching for power factor correction.</p>
-      <div class="tags">
-        <span>Raspberry Pi</span>
-        <span>Modbus RTU</span>
-        <span>InfluxDB</span>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<section id="experience" class="section">
-  <h2 class="section-title">Experience</h2>
-  <div class="timeline">
-    <div class="timeline-item">
-      <div class="timeline-marker"></div>
-      <div class="timeline-body">
-        <div class="timeline-header">
-          <h3>Embedded &amp; IoT Systems Engineer</h3>
-          <span class="timeline-date">Oct 2025 &ndash; Present</span>
+        <div class="title-block__cell">
+          <span class="title-block__label">Based in</span>
+          <span>Coimbatore, Tamil Nadu</span>
         </div>
-        <p class="timeline-org">Auvetra Labs Pvt Ltd &middot; Coimbatore, Tamil Nadu &middot; On-site</p>
-        <p>Developing embedded and IoT systems focused on automation, edge AI, real-time device communication, and cloud-connected infrastructure using ESP32, AWS, MQTT, industrial protocols, and computer vision technologies.</p>
       </div>
     </div>
-    <div class="timeline-item">
-      <div class="timeline-marker"></div>
-      <div class="timeline-body">
-        <div class="timeline-header">
-          <h3>Computer Vision Developer</h3>
-          <span class="timeline-date">Apr 2025 &ndash; Oct 2025</span>
-        </div>
-        <p class="timeline-org">Auvetra Labs Pvt Ltd (formerly Cyber Virtuous) &middot; Coimbatore, Tamil Nadu &middot; On-site</p>
-        <p>Stayed on through the company's transition from Cyber Virtuous to Auvetra Labs Private Limited, building computer vision models and pipelines that fed into the team's IoT and automation products.</p>
+  </section>
+
+</main>
+
+<div class="serial" role="dialog" aria-modal="false" aria-labelledby="serial-title" hidden>
+  <div class="serial__bar">
+    <span id="serial-title">Serial monitor, 115200 baud</span>
+    <button class="serial__close" type="button" aria-label="Close the serial monitor">×</button>
+  </div>
+  <pre class="serial__log" aria-live="polite"></pre>
+  <form class="serial__form" autocomplete="off">
+    <label class="visually-hidden" for="serial-in">Command</label>
+    <span class="serial__prompt" aria-hidden="true">&gt;</span>
+    <input class="serial__in" id="serial-in" type="text" spellcheck="false" placeholder="type help">
+  </form>
+</div>
+<footer class="colophon">
+  <div class="container">
+    <div class="title-block title-block--foot" role="group" aria-label="Title block">
+      <div class="title-block__cell tb-title">
+        <span class="title-block__label">Title</span>
+        <span class="tb-name">Portfolio of Mariya Nenot R</span>
+        <span>Embedded and IoT systems</span>
       </div>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-marker"></div>
-      <div class="timeline-body">
-        <div class="timeline-header">
-          <h3>Computer Vision Intern</h3>
-          <span class="timeline-date">Mar 2025 &ndash; Apr 2025</span>
-        </div>
-        <p class="timeline-org">Cyber Virtuous &middot; Coimbatore, Tamil Nadu &middot; On-site</p>
-        <p>Trained custom object-detection datasets and built real-time inference pipelines using YOLO and MobileNet SSD.</p>
-      </div>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-marker"></div>
-      <div class="timeline-body">
-        <div class="timeline-header">
-          <h3>Data Analyst Intern</h3>
-          <span class="timeline-date">Dec 2024 &ndash; Feb 2025</span>
-        </div>
-        <p class="timeline-org">HCLTech &middot; Madurai, Tamil Nadu &middot; Remote</p>
-        <p>Worked on data wrangling and model development, building the analytical foundation that carried into later computer vision and embedded systems work.</p>
-      </div>
+      <div class="title-block__cell"><span class="title-block__label">Drawn by</span><span>M. Nenot</span></div>
+      <div class="title-block__cell"><span class="title-block__label">Date</span><span class="num">Dec 2026</span></div>
+      <div class="title-block__cell"><span class="title-block__label">Scale</span><span class="num">1:1</span></div>
+      <div class="title-block__cell"><span class="title-block__label">Sheet</span><span class="num">1 of 1</span></div>
+      <div class="title-block__cell"><span class="title-block__label">Rev</span><span class="num">C</span></div>
+      <div class="title-block__cell tb-wide2"><span class="title-block__label">Location</span><span>Coimbatore, Tamil Nadu</span></div>
+      <div class="title-block__cell tb-wide3"><span class="title-block__label">Notes</span><span>© 2026 Mariya Nenot R</span><button class="serial-open" type="button">Open the serial monitor <kbd>`</kbd></button></div>
     </div>
   </div>
-
-  <div class="education-block">
-    <h3 class="education-title">Education</h3>
-    <div class="education-item">
-      <div class="timeline-header">
-        <h3>Bachelor's Degree, Information Technology with Data Science</h3>
-        <span class="timeline-date">Aug 2022 &ndash; May 2025</span>
-      </div>
-      <p class="timeline-org">Rathinam Global University &middot; Grade: 8.1</p>
-    </div>
-  </div>
-</section>
-
-<section id="process" class="section">
-  <h2 class="section-title">Engineering process</h2>
-  <p class="section-lede">How I take an IoT system from the first requirement to production</p>
-  <div class="process-grid">
-    <div class="process-item">
-      <span class="process-number">01</span>
-      <h3>Analyze</h3>
-      <p class="process-tagline">Understand the problem</p>
-      <p>Every project starts by understanding the requirements, constraints, and the real problem to solve. I focus on defining clear objectives before selecting technologies or designing the solution.</p>
-    </div>
-    <div class="process-item">
-      <span class="process-number">02</span>
-      <h3>Design</h3>
-      <p class="process-tagline">Build the system architecture</p>
-      <p>I design the complete system, from hardware and firmware to communication protocols, cloud infrastructure, and data flow, ensuring the solution is scalable, reliable, and maintainable.</p>
-    </div>
-    <div class="process-item">
-      <span class="process-number">03</span>
-      <h3>Develop</h3>
-      <p class="process-tagline">Implement and integrate</p>
-      <p>I build and integrate every component of the system, including embedded firmware, sensors, connectivity, cloud services, and user interfaces, into one working system.</p>
-    </div>
-    <div class="process-item">
-      <span class="process-number">04</span>
-      <h3>Validate</h3>
-      <p class="process-tagline">Test, optimize and deploy</p>
-      <p>I validate the system under real-world conditions, optimize performance and reliability, and prepare the solution for production deployment.</p>
-    </div>
-  </div>
-</section>
-
-<section id="skills" class="section">
-  <h2 class="section-title">Skills</h2>
-  <div class="skills-grid">
-    <div class="skill-category">
-      <h3>Programming languages</h3>
-      <ul class="skill-list">
-        <li>C</li>
-        <li>C++</li>
-        <li>Python</li>
-      </ul>
-    </div>
-    <div class="skill-category">
-      <h3>Embedded systems</h3>
-      <ul class="skill-list">
-        <li>ESP32</li>
-        <li>STM32</li>
-        <li>Raspberry Pi</li>
-        <li>Arduino</li>
-        <li>ESP-IDF / PlatformIO</li>
-        <li>FreeRTOS</li>
-      </ul>
-    </div>
-    <div class="skill-category">
-      <h3>Computer vision and AI</h3>
-      <ul class="skill-list">
-        <li>OpenCV</li>
-        <li>YOLO</li>
-        <li>Object detection</li>
-        <li>Edge AI</li>
-        <li>TensorFlow Lite</li>
-      </ul>
-    </div>
-    <div class="skill-category">
-      <h3>Protocols and cloud</h3>
-      <ul class="skill-list">
-        <li>MQTT</li>
-        <li>BLE / Zigbee</li>
-        <li>Wi-Fi / HTTP(S) / TCP-IP</li>
-        <li>UART / SPI / I2C</li>
-        <li>AWS IoT Core</li>
-        <li>AWS Lambda / DynamoDB</li>
-        <li>FastAPI / REST APIs</li>
-      </ul>
-    </div>
-    <div class="skill-category">
-      <h3>Databases and tools</h3>
-      <ul class="skill-list">
-        <li>PostgreSQL</li>
-        <li>MySQL / SQLite</li>
-        <li>Docker</li>
-        <li>Git & GitHub</li>
-        <li>Linux</li>
-        <li>Postman / NGINX</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="section alt-bg">
-  <h2 class="section-title">Get in touch</h2>
-  <div class="contact-content">
-    <div class="contact-info">
-      <p>I'm open to new opportunities and collaborations. Email is the quickest way to reach me.</p>
-      <ul class="contact-links">
-        <!-- EDIT ME: replace with your real email and links -->
-        <li><a href="mailto:mariyanenot1802@gmail.com">mariyanenot1802@gmail.com</a></li>
-        <li><a href="https://www.linkedin.com/in/mariya-nenot-1802sha/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
-      </ul>
-    </div>
-    <form class="contact-form" id="contact-form">
-      <label for="name">Name</label>
-      <input type="text" id="name" name="name" required>
-
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required>
-
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
-
-      <button type="submit" class="btn-primary">Send message</button>
-      <p class="form-note" id="form-note"></p>
-    </form>
-  </div>
-</section>
-
-<footer class="footer">
-  <p>&copy; <span id="year"></span> Mariya Nenot R. All rights reserved.</p>
 </footer>
+</div>
 
-<script src="script.js"></script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.querySelector('.theme-toggle');
+  var mq = matchMedia('(prefers-color-scheme: dark)');
+  function dark() { return (root.dataset.theme || (mq.matches ? 'dark' : 'light')) === 'dark'; }
+  function sync() { btn.textContent = dark() ? 'Light mode' : 'Dark mode'; btn.setAttribute('aria-pressed', String(dark())); }
+  btn.addEventListener('click', function () { var t = dark() ? 'light' : 'dark'; root.dataset.theme = t; try { localStorage.setItem('theme', t); } catch (e) {} sync(); });
+  mq.addEventListener('change', sync); sync();
+
+  var mat = document.querySelector('.mat'), top = document.querySelector('.ruler--top'), left = document.querySelector('.ruler--left');
+  function fill(el, n) { var h = ''; for (var i = 1; i <= n; i++) h += '<span>' + i + '</span>'; el.innerHTML = h; }
+  function rulers() { fill(top, Math.floor(mat.clientWidth / 80)); fill(left, Math.floor(mat.clientHeight / 80)); }
+  new ResizeObserver(rulers).observe(mat);
+})();
+</script>
+<script>
+(function () {
+  var projects = document.querySelectorAll('details.proj');
+  projects.forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (!d.open) return;
+      projects.forEach(function (o) { if (o !== d) o.open = false; });
+      requestAnimationFrame(function () { if (d.getBoundingClientRect().top < 0) d.scrollIntoView({ block: 'start' }); });
+    });
+  });
+  // an open project's name powers on like a tube light
+  projects.forEach(function (d) {
+    var sync = function () { d.classList.toggle('is-live', d.open); };
+    d.addEventListener('toggle', sync);
+  });
+  function openFrom(hash) { var t = hash && hash.length > 1 && document.querySelector(hash); if (t && t.matches('details.proj')) t.open = true; }
+  document.addEventListener('click', function (e) { var a = e.target.closest('a[href^="#"]'); if (a) openFrom(a.getAttribute('href')); });
+  openFrom(location.hash);
+})();
+</script>
+<script>
+(function () {
+  // entrance: once each piece lands, drop its animation so hover transforms work again
+  var els = document.querySelectorAll('.appear');
+  els.forEach(function (el) { el.addEventListener('animationend', function () { el.classList.add('is-in'); }, { once: true }); });
+  requestAnimationFrame(function () { requestAnimationFrame(function () {
+    var a = els[0] && els[0].getAnimations ? els[0].getAnimations() : [];
+    if (!a.some(function (x) { return x.playState === 'running' || x.playState === 'finished'; })) els.forEach(function (el) { el.classList.add('is-in'); });
+  }); });
+
+  // sections fade up once as they come into view
+  var blocks = document.querySelectorAll('main > section:not(.hero) > .container');
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('shown'); io.unobserve(e.target); } });
+  }, { threshold: 0.08, rootMargin: '0px 0px -8% 0px' });
+  blocks.forEach(function (b) {
+    if (b.getBoundingClientRect().top < innerHeight) return;
+    b.classList.add('reveal'); io.observe(b);
+  });
+  addEventListener('hashchange', function () { blocks.forEach(function (b) { b.classList.add('shown'); }); });
+})();
+</script>
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // a mark on each ruler follows the pointer across the mat
+  var mat = document.querySelector('.mat'), mx = document.querySelector('.ruler-mark--x'), my = document.querySelector('.ruler-mark--y');
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches && mat && mx && my) {
+    var lx = mx.firstChild, ly = my.firstChild, px = 0, py = 0, queued = false;
+    function paint() {
+      queued = false;
+      mx.style.transform = 'translateX(' + px + 'px)';
+      my.style.transform = 'translateY(' + py + 'px)';
+      lx.textContent = (px / 80).toFixed(1);
+      ly.textContent = (py / 80).toFixed(1);
+    }
+    var cx = 0, cy = 0;
+    function measure() {
+      var r = mat.getBoundingClientRect();
+      px = Math.round(cx - r.left); py = Math.round(cy - r.top);
+      if (!queued) { queued = true; requestAnimationFrame(paint); }
+    }
+    mat.addEventListener('pointermove', function (e) {
+      cx = e.clientX; cy = e.clientY;
+      mat.classList.add('is-measuring');
+      measure();
+    });
+    // scrolling moves the page under a still pointer, so re-read the left ruler
+    addEventListener('scroll', function () { if (mat.classList.contains('is-measuring')) measure(); }, { passive: true });
+    mat.addEventListener('pointerleave', function () { mat.classList.remove('is-measuring'); });
+  }
+
+  // the sketches draw themselves after their note lands, and again on hover
+  if (reduce) return;
+  document.querySelectorAll('.note--sketch').forEach(function (n) {
+    n.classList.add('is-drawing');
+    var busy = false;
+    n.addEventListener('mouseenter', function () {
+      if (busy) return;
+      busy = true;
+      n.classList.add('redraw');
+      requestAnimationFrame(function () {
+        n.querySelectorAll('.note__sketch [pathLength], .note__sketch text, .note__sketch .sk-dash').forEach(function (el) {
+          el.getAnimations().forEach(function (a) { a.cancel(); a.play(); });
+        });
+      });
+      setTimeout(function () { busy = false; }, 1600);
+    });
+  });
+})();
+</script>
+<script>
+(function () {
+  // the local time in Coimbatore, so a visitor knows when a reply is likely
+  var clock = document.querySelector('.nav__clock'), out = document.querySelector('.nav__time');
+  if (clock && out && window.Intl) {
+    var fmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Kolkata' });
+    var tick = function () { var now = new Date(); out.textContent = fmt.format(now); out.setAttribute('datetime', now.toISOString()); };
+    tick(); setInterval(tick, 20000);
+    clock.hidden = false;
+  }
+})();
+</script>
+<script>
+(function () {
+  // sticky notes can be picked up and moved around the mat; reload or double click puts them back
+  var list = document.querySelector('.notes'), hero = document.querySelector('.hero');
+  if (!list || !hero) return;
+  var wide = matchMedia('(min-width: 40.01rem) and (pointer: fine)');
+  function sync() { list.classList.toggle('can-drag', wide.matches); }
+  sync(); wide.addEventListener('change', sync);
+  var top = 20;
+
+  list.querySelectorAll('.note').forEach(function (n) {
+    var sx, sy, ox, oy, moved, dx = 0, dy = 0;
+    n.addEventListener('pointerdown', function (e) {
+      if (!wide.matches || e.button !== 0 || e.target.closest('a')) return;
+      e.preventDefault();
+      n.setPointerCapture(e.pointerId);
+      sx = e.clientX; sy = e.clientY; ox = dx; oy = dy; moved = false;
+      n.style.zIndex = ++top;
+      n.classList.add('is-in', 'is-dragging');
+    });
+    n.addEventListener('pointermove', function (e) {
+      if (!n.classList.contains('is-dragging')) return;
+      var h = hero.getBoundingClientRect(), r = n.getBoundingClientRect();
+      var nx = ox + e.clientX - sx, ny = oy + e.clientY - sy;
+      // keep the note on the hero part of the mat
+      var minX = dx - (r.left - h.left), maxX = dx + (h.right - r.right);
+      var minY = dy - (r.top - h.top), maxY = dy + (h.bottom - r.bottom);
+      dx = Math.max(minX, Math.min(maxX, nx)); dy = Math.max(minY, Math.min(maxY, ny));
+      if (Math.abs(e.clientX - sx) + Math.abs(e.clientY - sy) > 3) moved = true;
+      n.style.setProperty('--dx', dx + 'px'); n.style.setProperty('--dy', dy + 'px');
+    });
+    function drop(e) {
+      if (!n.classList.contains('is-dragging')) return;
+      n.classList.remove('is-dragging');
+      if (n.hasPointerCapture(e.pointerId)) n.releasePointerCapture(e.pointerId);
+    }
+    n.addEventListener('pointerup', drop);
+    n.addEventListener('pointercancel', drop);
+    n.addEventListener('dblclick', function () {
+      dx = 0; dy = 0;
+      n.style.removeProperty('--dx'); n.style.removeProperty('--dy');
+    });
+  });
+})();
+</script>
+<script>
+(function () {
+  // doodles on the mat sketch themselves when they come into view
+  var ds = document.querySelectorAll('.doodle');
+  if (!ds.length || matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-drawn'); io.unobserve(e.target); } });
+  }, { threshold: 0.4 });
+  ds.forEach(function (d) { d.classList.add('will-draw'); io.observe(d); });
+})();
+</script>
+<script>
+(function () {
+  // the BLE row reads a signal that gets stronger as it nears the middle of the screen
+  var meter = document.querySelector('.rssi');
+  if (meter) {
+    var row = meter.closest('.proj'), val = meter.querySelector('.rssi__val'), state = meter.querySelector('.rssi__state');
+    var bars = meter.querySelectorAll('i'), queued = false;
+    var read = function () {
+      queued = false;
+      var r = row.getBoundingClientRect(), vh = innerHeight;
+      var d = Math.abs(r.top + Math.min(r.height, 120) / 2 - vh / 2);
+      var k = Math.max(0, Math.min(1, 1 - d / (vh * 0.55)));
+      var dbm = Math.round(-95 + k * 50);
+      val.textContent = '\u2212' + Math.abs(dbm) + ' dBm';
+      bars.forEach(function (b, i) { b.classList.toggle('on', dbm >= -90 + i * 10); });
+      var here = dbm >= -80;
+      meter.classList.toggle('is-near', here);
+      state.textContent = here ? 'in the room' : 'away';
+    };
+    var ask = function () { if (!queued) { queued = true; requestAnimationFrame(read); } };
+    addEventListener('scroll', ask, { passive: true });
+    addEventListener('resize', ask);
+    meter.hidden = false;
+    read();
+  }
+
+  // a serial monitor, opened with the backtick key or the button in the footer
+  var box = document.querySelector('.serial');
+  if (!box) return;
+  var log = box.querySelector('.serial__log'), form = box.querySelector('.serial__form'), input = box.querySelector('.serial__in');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var t0 = 0, booted = false, opener = null, queue = [], typing = false;
+
+  function stamp() { return Math.round(performance.now() - t0); }
+  function line(text, kind) {
+    var el = document.createElement('span');
+    el.className = 'serial__line' + (kind ? ' serial__line--' + kind : '');
+    el.textContent = text + '\n';
+    log.appendChild(el);
+    log.scrollTop = log.scrollHeight;
+  }
+  function say(lines) {
+    lines.forEach(function (l) { queue.push(l); });
+    if (!typing) next();
+  }
+  function next() {
+    var l = queue.shift();
+    if (!l) { typing = false; return; }
+    typing = true;
+    line(typeof l[0] === 'function' ? l[0]() : l[0], l[1]);
+    setTimeout(next, reduce ? 0 : 140);
+  }
+  function info(tag, msg) { return [function () { return 'I (' + stamp() + ') ' + tag + ': ' + msg; }, 'info']; }
+
+  function boot() {
+    t0 = performance.now();
+    say([
+      ['rst:0x1 (POWERON_RESET), boot:0x13 (SPI_FAST_FLASH_BOOT)', 'dim'],
+      info('boot', 'portfolio of Mariya Nenot R'),
+      info('wifi', 'connecting from Coimbatore'),
+      info('wifi', 'connected'),
+      info('ble', 'scanning for visitors'),
+      info('ble', 'visitor found, ' + '\u2212' + '48 dBm, in the room'),
+      ['type help to see the commands', 'dim']
+    ]);
+  }
+
+  var commands = {
+    help: function () { return [['help, about, projects, contact, clear, exit', '']]; },
+    about: function () { return [['Embedded and IoT engineer in Coimbatore, Tamil Nadu.', ''], ['Firmware, circuit boards and the cloud around them.', '']]; },
+    projects: function () {
+      return Array.prototype.map.call(document.querySelectorAll('.proj'), function (p) {
+        return [p.querySelector('.proj__no').firstChild.textContent + '  ' + p.querySelector('.proj__name').textContent, ''];
+      });
+    },
+    contact: function () {
+      var mail = document.querySelector('a[href^="mailto:"]'), li = document.querySelector('a[href*="linkedin.com"]');
+      var out = [];
+      if (mail) out.push(['email     ' + mail.getAttribute('href').replace('mailto:', ''), '']);
+      if (li) out.push(['linkedin  ' + li.getAttribute('href'), '']);
+      return out;
+    },
+    clear: function () { log.textContent = ''; return []; },
+    exit: function () { close(); return []; }
+  };
+
+  function open() {
+    if (!box.hidden) { input.focus(); return; }
+    opener = document.activeElement;
+    box.hidden = false;
+    requestAnimationFrame(function () { box.classList.add('is-open'); });
+    input.focus();
+    if (!booted) { booted = true; boot(); }
+  }
+  function close() {
+    box.classList.remove('is-open');
+    box.hidden = true;
+    if (opener && opener.focus) opener.focus();
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var cmd = input.value.trim().toLowerCase();
+    input.value = '';
+    if (!cmd) return;
+    line('> ' + cmd, 'cmd');
+    var run = commands[cmd];
+    if (run) say(run());
+    else say([['E (' + stamp() + ') shell: unknown command "' + cmd + '", type help', 'err']]);
+  });
+
+  box.querySelector('.serial__close').addEventListener('click', close);
+  document.querySelectorAll('.serial-open').forEach(function (b) { b.addEventListener('click', open); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !box.hidden) { close(); return; }
+    var t = e.target, typingHere = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+    if ((e.key === '`' || e.key === '~') && !typingHere && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); open(); }
+  });
+})();
+</script>
 </body>
 </html>
