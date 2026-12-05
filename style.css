@@ -12,6 +12,7 @@
 /* Hallmark · answered: owner asked for pencil doodles on the mat, engineering bits, arrows with notes and desk marks, that draw themselves into view */
 /* Hallmark · answered: owner asked for the open project name to flicker on like a tube light in sky blue */
 /* Hallmark · answered: owner asked for a serial monitor easter egg, a signal meter on the BLE row and callouts on the board photo */
+/* Hallmark · answered: owner reported the project list was hard to read, so it sits on a solid sheet with larger, brighter secondary text and a softer mat grid */
 /* Hallmark · waive 37 · Caveat is used only by .chalk-dim and the hero sticky notes · the owner asked for chalk handwriting like their blueprint mat reference */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -21,6 +22,10 @@
   --font-chalk: "Caveat", "Segoe Print", cursive;
   --color-chalk: oklch(94% 0.035 95);
   --color-spark: oklch(82% 0.11 230); --color-spark-glow: oklch(82% 0.11 230 / 0.55);
+  --color-dot: color-mix(in oklch, var(--color-rule-2) 55%, transparent);
+  --color-dot-2: color-mix(in oklch, var(--color-grid-2) 50%, transparent);
+  --color-sheet: var(--color-paper-2);
+  --color-sheet-open: color-mix(in oklch, var(--color-paper-2), var(--color-ink) 5%);
   --color-copper: oklch(72% 0.13 55); --color-copper-dim: oklch(72% 0.13 55 / 0.35);
   --color-note-yellow: oklch(91% 0.13 98); --color-note-pink: oklch(86% 0.08 5);
   --shadow-photo: 0 2px 6px oklch(20% 0.02 260 / 0.25);
@@ -546,8 +551,8 @@ h1 { font-size: var(--text-display-s); }
   overflow: clip;
   background-color: var(--color-paper);
   background-image:
-    radial-gradient(circle, var(--color-rule-2) 1.8px, transparent 2.4px),
-    radial-gradient(circle, var(--color-grid-2) 1.1px, transparent 1.6px);
+    radial-gradient(circle, var(--color-dot) 1.8px, transparent 2.4px),
+    radial-gradient(circle, var(--color-dot-2) 1.1px, transparent 1.6px);
   background-size: 80px 80px, 16px 16px;
   background-position: -40px -40px, -8px -8px;
 }
@@ -1659,4 +1664,32 @@ kbd {
 
 @media (prefers-reduced-motion: reduce) {
   .js .serial { transition: none; transform: none; }
+}
+
+/* ---------- Work: the project list on its own sheet, for reading ---------- */
+.projects {
+  background: var(--color-sheet);
+  border: var(--rule-hair) solid var(--color-rule-2);
+  border-top: var(--rule-heavy) solid var(--color-rule);
+  padding-inline: var(--space-lg);
+}
+
+.proj:last-child { border-bottom: 0; }
+
+/* the open project lifts off the sheet */
+.proj[open] {
+  margin-inline: calc(var(--space-lg) * -1);
+  padding-inline: var(--space-lg);
+  background: var(--color-sheet-open);
+}
+
+.proj__sub,
+.proj__stack { font-size: var(--text-md); }
+.proj__sub { color: var(--color-ink-2); }
+.proj__no { font-size: 0.9375rem; color: var(--color-ink-2); }
+.proj__rev { color: var(--color-muted); opacity: 1; }
+
+@media (max-width: 40rem) {
+  .projects { padding-inline: var(--space-md); }
+  .proj[open] { margin-inline: calc(var(--space-md) * -1); padding-inline: var(--space-md); }
 }
