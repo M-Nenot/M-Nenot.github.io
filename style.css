@@ -13,8 +13,9 @@
 /* Hallmark · answered: owner asked for the open project name to flicker on like a tube light in sky blue */
 /* Hallmark · answered: owner asked for a serial monitor easter egg, a signal meter on the BLE row and callouts on the board photo */
 /* Hallmark · answered: owner reported the project list was hard to read, so it sits on a solid sheet with larger, brighter secondary text and a softer mat grid */
-/* Hallmark · answered: owner asked for a white coffee cup drawing on the mat, with steam */
+/* Hallmark · answered: owner asked for bold chalk-marker doodles with notes, like their blueprint mat reference, and a spilled coffee */
 /* Hallmark · answered: owner asked for a scope trace behind the pointer, a status LED tied to Coimbatore time, a night shift, a breadboard jumper to email and more serial commands */
+/* Hallmark · answered: owner asked for real-looking desk objects on the mat, a filament spool, a steel scale, markers and a 3D print, like their reference */
 /* Hallmark · waive 37 · Caveat is used only by .chalk-dim and the hero sticky notes · the owner asked for chalk handwriting like their blueprint mat reference */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -29,6 +30,12 @@
   --color-sheet: var(--color-paper-2);
   --color-sheet-open: color-mix(in oklch, var(--color-paper-2), var(--color-ink) 5%);
   --color-night-shade: oklch(8% 0.03 260 / 0.35); --color-lamp: oklch(97% 0.02 230 / 0.13);
+  --color-spool: oklch(23% 0.008 260); --color-spool-lip: oklch(31% 0.008 260);
+  --color-pla: oklch(70% 0.17 150); --color-pla-dark: oklch(55% 0.15 150);
+  --color-steel: oklch(83% 0.008 250); --color-steel-shine: oklch(93% 0.006 250 / 0.7); --color-steel-ink: oklch(32% 0.01 250);
+  --color-marker: oklch(96% 0.004 250); --color-marker-band: oklch(84% 0.006 250); --color-marker-cap: oklch(24% 0.01 260);
+  --color-print: oklch(84% 0.1 230); --color-print-mid: oklch(72% 0.11 232); --color-print-dark: oklch(60% 0.11 234);
+  --shadow-obj: drop-shadow(0 10px 12px oklch(8% 0.03 260 / 0.45));
   --color-copper: oklch(72% 0.13 55); --color-copper-dim: oklch(72% 0.13 55 / 0.35);
   --color-note-yellow: oklch(91% 0.13 98); --color-note-pink: oklch(86% 0.08 5);
   --shadow-photo: 0 2px 6px oklch(20% 0.02 260 / 0.25);
@@ -1379,7 +1386,7 @@ html:not(.js) .theme-toggle { display: none; }
 .doodle g {
   fill: none;
   stroke: currentColor;
-  stroke-width: 2;
+  stroke-width: 2.6;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
@@ -1391,10 +1398,10 @@ html:not(.js) .theme-toggle { display: none; }
   font-size: 22px;
 }
 
-.doodle--bit { opacity: 0.45; }
-.doodle--mark { opacity: 0.28; }
+.doodle--bit { opacity: 0.78; }
+.doodle--mark { opacity: 0.55; }
 .doodle--mark g { stroke-width: 5; }
-.doodle--note { opacity: 0.85; }
+.doodle--note { opacity: 0.95; }
 .doodle--note text { font-size: 26px; }
 
 /* they sketch themselves in when scrolled to */
@@ -1697,23 +1704,9 @@ kbd {
   .proj[open] { margin-inline: calc(var(--space-md) * -1); padding-inline: var(--space-md); }
 }
 
-/* ---------- Hero: a white coffee cup beside its ring, still steaming ---------- */
-.doodle--cup { opacity: 0.9; }
-.doodle--cup g { stroke-width: 2.6; }
-.doodle--cup .cup__steam { stroke-width: 2; }
+/* ---------- Hero: a spilled coffee under the buttons ---------- */
+.doodle--spill text { font-size: 24px; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .js .doodle--cup.is-drawn .cup__steam {
-    transform-box: fill-box;
-    animation: cup-steam 3.2s ease-in-out calc(var(--doodle-delay, 0s) + 1.6s) infinite;
-  }
-}
-
-@keyframes cup-steam {
-  0% { transform: translateY(0); opacity: 1; }
-  60% { transform: translateY(-6px); opacity: 0.35; }
-  100% { transform: translateY(0); opacity: 1; }
-}
 
 /* ---------- Nav: an LED that follows the day in Coimbatore ---------- */
 .nav__clock { display: inline-flex; align-items: center; gap: var(--space-xs); }
@@ -1822,3 +1815,54 @@ kbd {
 }
 
 .hero__head { position: relative; }
+
+/* ---------- Desk objects lying on the mat ---------- */
+.hero, .path, .close { position: relative; }
+
+.obj {
+  position: absolute;
+  height: auto;
+  overflow: visible;
+  z-index: 2;
+  pointer-events: none;
+  filter: var(--shadow-obj);
+}
+
+/* the mat clips them at its edge, like things half off the desk */
+.obj--spool { right: -5.5rem; bottom: -4rem; width: 15rem; transform: rotate(-12deg); }
+.obj--scale { right: -9rem; bottom: 2.5rem; width: 30rem; transform: rotate(-5deg); }
+.obj--markers { right: 3rem; bottom: 4rem; width: 13rem; }
+.obj--cube { right: 18rem; bottom: 3.5rem; width: 5rem; transform: rotate(8deg); }
+
+.spool__flange { fill: var(--color-spool); }
+.spool__lip { fill: none; stroke: var(--color-spool-lip); stroke-width: 4; }
+.spool__pla { fill: var(--color-pla); }
+.spool__wind { fill: none; stroke: var(--color-pla-dark); stroke-width: 1; opacity: 0.55; }
+.spool__hub { fill: var(--color-spool); }
+.spool__hubring { fill: none; stroke: var(--color-spool-lip); stroke-width: 3; }
+.spool__window { fill: var(--color-paper); }
+.spool__hole { fill: var(--color-paper); }
+.spool__end { fill: none; stroke: var(--color-pla); stroke-width: 3.5; stroke-linecap: round; }
+
+.scale__plate { fill: var(--color-steel); }
+.scale__shine { fill: var(--color-steel-shine); }
+.scale__ticks { fill: none; stroke: var(--color-steel-ink); stroke-width: 1.2; }
+.scale__nums text, .scale__unit { fill: var(--color-steel-ink); font-family: var(--font-outlier); font-size: 11px; font-weight: 500; }
+.scale__hole { fill: var(--color-paper); stroke: var(--color-steel-ink); stroke-width: 1; }
+
+.marker__tip { fill: var(--color-marker-cap); }
+.marker__body { fill: var(--color-marker); }
+.marker__band { fill: var(--color-marker-band); }
+.marker__cap { fill: var(--color-marker-cap); }
+.marker__cap--blue { fill: var(--color-print-mid); }
+.marker__clip { fill: var(--color-steel-shine); }
+
+.cube__top { fill: var(--color-print); }
+.cube__left { fill: var(--color-print-mid); }
+.cube__right { fill: var(--color-print-dark); }
+.cube__layers { fill: none; stroke: var(--color-print-dark); stroke-width: 0.8; opacity: 0.5; }
+.cube__mark { fill: var(--color-print-dark); font-family: var(--font-display); font-size: 14px; font-weight: 600; }
+
+@media (max-width: 60rem) {
+  .obj { display: none; }
+}
