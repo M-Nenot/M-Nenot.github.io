@@ -426,26 +426,84 @@
         </div>
       </div>
       <div class="jumper">
-        <p class="jumper__hint" id="jumper-hint">Or wire it up. Drag the jumper from you to me.</p>
+        <p class="jumper__hint" id="jumper-hint">Or wire it up. Plug the display’s red power wire into the + rail.</p>
         <div class="jumper__stage">
-          <svg class="jumper__board" viewBox="0 0 480 110" aria-hidden="true" focusable="false">
+          <svg class="bb" viewBox="0 -84 640 334" role="img" aria-label="A breadboard with an ESP32 board and an OLED display wired over I2C, SDA to D21 and SCL to D22. The display's power wire is loose.">
             <defs>
-              <pattern id="holes" width="16" height="16" patternUnits="userSpaceOnUse" x="2" y="3">
-                <rect class="jumper__hole" x="6" y="6" width="4" height="4" rx="1"/>
-              </pattern>
+              <pattern id="bb-holes-a" width="12" height="12" patternUnits="userSpaceOnUse" x="24" y="60"><rect class="bb__hole" x="4" y="4" width="4" height="4" rx="0.8"/></pattern>
+              <pattern id="bb-holes-b" width="12" height="12" patternUnits="userSpaceOnUse" x="24" y="130"><rect class="bb__hole" x="4" y="4" width="4" height="4" rx="0.8"/></pattern>
+              <pattern id="bb-rail-t" width="72" height="12" patternUnits="userSpaceOnUse" x="24" y="22"><rect class="bb__hole" x="4" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="16" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="28" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="40" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="52" y="4" width="4" height="4" rx="0.8"/></pattern>
+              <pattern id="bb-rail-b" width="72" height="12" patternUnits="userSpaceOnUse" x="24" y="200"><rect class="bb__hole" x="4" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="16" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="28" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="40" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="52" y="4" width="4" height="4" rx="0.8"/></pattern>
             </defs>
-            <rect class="jumper__plate" x="1" y="1" width="478" height="108" rx="6"/>
-            <rect x="12" y="24" width="456" height="62" fill="url(#holes)"/>
-            <path class="jumper__rail" d="M12 12 H468 M12 98 H468"/>
-            <circle class="jumper__pin" cx="60" cy="55" r="7"/>
-            <circle class="jumper__pin jumper__pin--me" cx="420" cy="55" r="7"/>
-            <text class="jumper__label" x="60" y="40" text-anchor="middle">you</text>
-            <text class="jumper__label" x="420" y="40" text-anchor="middle">me</text>
-            <circle class="jumper__led" cx="452" cy="55" r="6"/>
-            <path class="jumper__wire" d="M60 55 C 90 110, 130 110, 150 80"/>
+
+            <!-- the breadboard -->
+            <rect class="bb__body" x="4" y="4" width="632" height="242" rx="8"/>
+            <path class="bb__red" d="M24 17 H620 M24 233 H620"/>
+            <path class="bb__blue" d="M24 51 H620 M24 199 H620"/>
+            <rect class="bb__groove" x="24" y="120" width="596" height="10" rx="2"/>
+            <rect x="24" y="22" width="600" height="24" fill="url(#bb-rail-t)"/>
+            <rect x="24" y="200" width="600" height="24" fill="url(#bb-rail-b)"/>
+            <rect x="24" y="60" width="600" height="60" fill="url(#bb-holes-a)"/>
+            <rect x="24" y="130" width="600" height="60" fill="url(#bb-holes-b)"/>
+            <g class="bb__marks"><text x="30" y="58" text-anchor="middle">1</text><text x="138" y="58" text-anchor="middle">10</text><text x="258" y="58" text-anchor="middle">20</text><text x="378" y="58" text-anchor="middle">30</text><text x="498" y="58" text-anchor="middle">40</text><text x="618" y="58" text-anchor="middle">50</text><text x="17" y="68.5" text-anchor="middle">a</text><text x="17" y="80.5" text-anchor="middle">b</text><text x="17" y="92.5" text-anchor="middle">c</text><text x="17" y="104.5" text-anchor="middle">d</text><text x="17" y="116.5" text-anchor="middle">e</text><text x="17" y="138.5" text-anchor="middle">f</text><text x="17" y="150.5" text-anchor="middle">g</text><text x="17" y="162.5" text-anchor="middle">h</text><text x="17" y="174.5" text-anchor="middle">i</text><text x="17" y="186.5" text-anchor="middle">j</text>
+              <text class="bb__plus" x="12" y="31">+</text><text class="bb__minus" x="12" y="43">−</text>
+              <text class="bb__minus" x="12" y="209">−</text><text class="bb__plus" x="12" y="221">+</text>
+            </g>
+
+            <!-- ESP32 DevKit straddling the channel, top header in row b, so row a is free -->
+            <g class="esp">
+              <rect class="esp__usb" x="24" y="114" width="20" height="26" rx="2"/>
+              <rect class="esp__pcb" x="36" y="71" width="206" height="110" rx="4"/>
+              <rect class="esp__header" x="46" y="72" width="184" height="12" rx="1"/>
+              <rect class="esp__header" x="46" y="166" width="184" height="12" rx="1"/>
+              <g class="esp__pin"><rect x="51.5" y="75.5" width="5" height="5"/><rect x="63.5" y="75.5" width="5" height="5"/><rect x="75.5" y="75.5" width="5" height="5"/><rect x="87.5" y="75.5" width="5" height="5"/><rect x="99.5" y="75.5" width="5" height="5"/><rect x="111.5" y="75.5" width="5" height="5"/><rect x="123.5" y="75.5" width="5" height="5"/><rect x="135.5" y="75.5" width="5" height="5"/><rect x="147.5" y="75.5" width="5" height="5"/><rect x="159.5" y="75.5" width="5" height="5"/><rect x="171.5" y="75.5" width="5" height="5"/><rect x="183.5" y="75.5" width="5" height="5"/><rect x="195.5" y="75.5" width="5" height="5"/><rect x="207.5" y="75.5" width="5" height="5"/><rect x="219.5" y="75.5" width="5" height="5"/><rect x="51.5" y="169.5" width="5" height="5"/><rect x="63.5" y="169.5" width="5" height="5"/><rect x="75.5" y="169.5" width="5" height="5"/><rect x="87.5" y="169.5" width="5" height="5"/><rect x="99.5" y="169.5" width="5" height="5"/><rect x="111.5" y="169.5" width="5" height="5"/><rect x="123.5" y="169.5" width="5" height="5"/><rect x="135.5" y="169.5" width="5" height="5"/><rect x="147.5" y="169.5" width="5" height="5"/><rect x="159.5" y="169.5" width="5" height="5"/><rect x="171.5" y="169.5" width="5" height="5"/><rect x="183.5" y="169.5" width="5" height="5"/><rect x="195.5" y="169.5" width="5" height="5"/><rect x="207.5" y="169.5" width="5" height="5"/><rect x="219.5" y="169.5" width="5" height="5"/></g>
+              <g class="esp__label"><text x="54" y="92" text-anchor="middle">3V3</text><text x="66" y="92" text-anchor="middle">GND</text><text x="174" y="92" text-anchor="middle">D21</text><text x="210" y="92" text-anchor="middle">D22</text><text x="136" y="160" text-anchor="middle">ESP32 DevKit</text></g>
+              <rect class="esp__btn" x="52" y="98" width="10" height="10" rx="1"/><rect class="esp__btn" x="52" y="142" width="10" height="10" rx="1"/>
+              <circle class="esp__btn-cap" cx="57" cy="103" r="2.6"/><circle class="esp__btn-cap" cx="57" cy="147" r="2.6"/>
+              <rect class="esp__led esp__led--pwr" x="76" y="114" width="5" height="7" rx="1"/>
+              <rect class="esp__led esp__led--io" x="76" y="129" width="5" height="7" rx="1"/>
+              <rect class="esp__can" x="118" y="96" width="94" height="56" rx="3"/>
+              <text class="esp__can-text" x="165" y="122" text-anchor="middle">ESP32-WROOM-32</text>
+              <text class="esp__can-text" x="165" y="134" text-anchor="middle">Wi-Fi BT</text>
+              <rect class="esp__ant" x="212" y="96" width="26" height="56" rx="2"/>
+              <path class="esp__trace" d="M218 146 V102 H224 V140 H230 V102 H234"/>
+            </g>
+
+            <!-- 0.96 inch I2C OLED, pins in row a, the module overhangs the top edge -->
+            <g class="oled">
+              <rect class="oled__board" x="420" y="-78" width="140" height="150" rx="5"/>
+              <circle class="oled__mount" cx="430" cy="-68" r="4"/><circle class="oled__mount" cx="550" cy="-68" r="4"/>
+              <circle class="oled__mount" cx="430" cy="38" r="4"/><circle class="oled__mount" cx="550" cy="38" r="4"/>
+              <rect class="esp__header" x="440" y="60" width="56" height="12" rx="1"/>
+              <g class="esp__pin"><rect x="447.5" y="63.5" width="5" height="5"/><rect x="459.5" y="63.5" width="5" height="5"/><rect x="471.5" y="63.5" width="5" height="5"/><rect x="483.5" y="63.5" width="5" height="5"/></g>
+              <g class="esp__label"><text x="450" y="54" text-anchor="middle">GND</text><text x="462" y="54" text-anchor="middle">VCC</text><text x="474" y="54" text-anchor="middle">SCL</text><text x="486" y="54" text-anchor="middle">SDA</text></g>
+              <rect class="oled__glass" x="430" y="-56" width="120" height="84" rx="2"/>
+              <rect class="oled__screen" x="436" y="-50" width="108" height="64"/>
+              <g class="oled__ui">
+                <text class="oled__l1" x="442" y="-28">BOOT</text>
+                <text class="oled__l2" x="442" y="4"></text>
+                <rect class="oled__track" x="442" y="-18" width="94" height="7" rx="1"/>
+                <rect class="oled__bar" x="442" y="-18" width="94" height="7" rx="1"/>
+              </g>
+            </g>
+
+            <!-- jumpers, hole to hole, bent square like a tidy bench -->
+            <g class="wire">
+              <path class="wire__red" d="M54 66 V28"/>
+              <path class="wire__black" d="M66 66 V40"/>
+              <path class="wire__black" d="M450 78 H402 V40"/>
+              <path class="wire__green" d="M174 66 V56 H382 V102 H486"/>
+              <path class="wire__yellow" d="M210 66 V62 H370 V90 H474"/>
+              <path class="wire__red wire__loose" d="M462 114 C 480 92, 556 96, 566 168"/>
+            </g>
+            <g class="wire__ends"><rect x="51" y="63" width="6" height="6" rx="1"/><rect x="51" y="25" width="6" height="6" rx="1"/><rect x="63" y="63" width="6" height="6" rx="1"/><rect x="63" y="37" width="6" height="6" rx="1"/><rect x="171" y="63" width="6" height="6" rx="1"/><rect x="207" y="63" width="6" height="6" rx="1"/><rect x="447" y="75" width="6" height="6" rx="1"/><rect x="399" y="37" width="6" height="6" rx="1"/><rect x="471" y="87" width="6" height="6" rx="1"/><rect x="483" y="99" width="6" height="6" rx="1"/><rect x="459" y="111" width="6" height="6" rx="1"/></g>
+            <g class="bb__notes">
+              <text x="300" y="48.5" text-anchor="middle">I2C, SDA D21, SCL D22</text>
+            </g>
+            <circle class="bb__target" cx="570" cy="28" r="7"/>
           </svg>
-          <button class="jumper__end" type="button" aria-describedby="jumper-hint" style="left:31.25%;top:72.7%">
-            <span class="visually-hidden">Connect the wire and email me</span>
+          <button class="jumper__end" type="button" aria-describedby="jumper-hint" style="left:88.4%;top:75.4%">
+            <span class="visually-hidden">Plug in the power wire and email me</span>
           </button>
         </div>
       </div>
@@ -860,23 +918,25 @@ document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && 
     });
   }
 
-  // contact: drag the jumper from "you" to "me" and the email opens
+  // contact: plug the display's loose power wire into the + rail, it boots and opens email
   var stage = document.querySelector('.jumper__stage');
   if (stage) {
-    var svg = stage.querySelector('svg'), wire = stage.querySelector('.jumper__wire'), end = stage.querySelector('.jumper__end');
+    var svg = stage.querySelector('svg'), wire = stage.querySelector('.wire__loose'), end = stage.querySelector('.jumper__end');
     var box = stage.closest('.jumper'), mail = document.querySelector('a[href^="mailto:"]');
-    var YOU = { x: 60, y: 55 }, ME = { x: 420, y: 55 }, REST = { x: 150, y: 80 }, pos = { x: REST.x, y: REST.y };
+    var l1 = stage.querySelector('.oled__l1'), l2 = stage.querySelector('.oled__l2');
+    var VCC = { x: 462, y: 114 }, RAIL = { x: 570, y: 28 }, REST = { x: 566, y: 168 }, pos = { x: REST.x, y: REST.y }, busy = false;
     var place = function (p) {
       pos = p;
-      var sag = Math.max(YOU.y, p.y) + 30 + Math.abs(p.x - YOU.x) * 0.08;
-      wire.setAttribute('d', 'M' + YOU.x + ' ' + YOU.y + ' C ' + (YOU.x + (p.x - YOU.x) * 0.25) + ' ' + sag + ', ' + (YOU.x + (p.x - YOU.x) * 0.75) + ' ' + sag + ', ' + p.x + ' ' + p.y);
-      end.style.left = (p.x / 480 * 100) + '%';
-      end.style.top = (p.y / 110 * 100) + '%';
+      var top = Math.min(VCC.y, p.y) - 22;
+      if (Math.hypot(p.x - RAIL.x, p.y - RAIL.y) < 1) wire.setAttribute('d', 'M' + VCC.x + ' ' + VCC.y + ' H' + RAIL.x + ' V' + RAIL.y);
+      else wire.setAttribute('d', 'M' + VCC.x + ' ' + VCC.y + ' C ' + (VCC.x + (p.x - VCC.x) * 0.25) + ' ' + top + ', ' + (VCC.x + (p.x - VCC.x) * 0.85) + ' ' + top + ', ' + p.x + ' ' + p.y);
+      end.style.left = (p.x / 640 * 100) + '%';
+      end.style.top = ((p.y + 84) / 334 * 100) + '%';
     };
     var toSvg = function (e) {
       var pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY;
       var q = pt.matrixTransform(svg.getScreenCTM().inverse());
-      return { x: Math.max(8, Math.min(472, q.x)), y: Math.max(8, Math.min(102, q.y)) };
+      return { x: Math.max(10, Math.min(630, q.x)), y: Math.max(-80, Math.min(244, q.y)) };
     };
     var ease = function (to, done) {
       if (reduce) { place(to); if (done) done(); return; }
@@ -887,28 +947,44 @@ document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && 
         if (k < 1) requestAnimationFrame(step); else if (done) done();
       })(t0);
     };
+    var screen = function (a, b) { l1.textContent = a; l2.textContent = b || ''; };
     var connect = function () {
-      ease(ME, function () {
-        box.classList.add('is-connected');
-        setTimeout(function () { if (mail) location.href = mail.getAttribute('href'); }, 650);
-        setTimeout(function () { box.classList.remove('is-connected'); ease(REST); }, 2600);
+      if (busy) return;
+      busy = true;
+      ease(RAIL, function () {
+        box.classList.add('is-connected', 'is-loading');
+        screen('BOOT', 'i2c 0x3C ok');
+        setTimeout(function () { screen('LOADING', 'i2c 0x3C ok'); }, reduce ? 0 : 500);
+        setTimeout(function () {
+          box.classList.remove('is-loading');
+          screen('OPENING MAIL', 'say hello');
+          if (mail) location.href = mail.getAttribute('href');
+        }, reduce ? 400 : 2100);
+        setTimeout(function () {
+          box.classList.remove('is-connected');
+          screen('BOOT', '');
+          ease(REST, function () { busy = false; });
+        }, reduce ? 2400 : 4800);
       });
     };
     var dragging = false, moved = 0, start = null;
     end.addEventListener('pointerdown', function (e) {
+      if (busy) return;
       dragging = true; moved = 0; start = { x: e.clientX, y: e.clientY };
       end.setPointerCapture(e.pointerId); box.classList.add('is-dragging');
     });
     end.addEventListener('pointermove', function (e) {
       if (!dragging) return;
       moved = Math.max(moved, Math.hypot(e.clientX - start.x, e.clientY - start.y));
-      place(toSvg(e));
+      var p = toSvg(e);
+      box.classList.toggle('is-near', Math.hypot(p.x - RAIL.x, p.y - RAIL.y) < 40);
+      place(p);
     });
     var drop = function () {
       if (!dragging) return;
-      dragging = false; box.classList.remove('is-dragging');
+      dragging = false; box.classList.remove('is-dragging', 'is-near');
       if (moved < 4) return;
-      if (Math.hypot(pos.x - ME.x, pos.y - ME.y) < 34) connect(); else ease(REST);
+      if (Math.hypot(pos.x - RAIL.x, pos.y - RAIL.y) < 40) connect(); else ease(REST);
     };
     end.addEventListener('pointerup', drop);
     end.addEventListener('pointercancel', drop);
