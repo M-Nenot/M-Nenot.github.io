@@ -425,86 +425,145 @@
           <span>Coimbatore, Tamil Nadu</span>
         </div>
       </div>
-      <div class="jumper">
-        <p class="jumper__hint" id="jumper-hint">Or wire it up. Plug the display’s red power wire into the + rail.</p>
+      <div class="jumper" data-view="board">
+        <p class="jumper__hint" id="jumper-hint">Or power it up. Plug the white USB-C cable into the board.</p>
         <div class="jumper__stage">
-          <svg class="bb" viewBox="0 -84 640 334" role="img" aria-label="A breadboard with an ESP32 board and an OLED display wired over I2C, SDA to D21 and SCL to D22. The display's power wire is loose.">
-            <defs>
-              <pattern id="bb-holes-a" width="12" height="12" patternUnits="userSpaceOnUse" x="24" y="60"><rect class="bb__hole" x="4" y="4" width="4" height="4" rx="0.8"/></pattern>
-              <pattern id="bb-holes-b" width="12" height="12" patternUnits="userSpaceOnUse" x="24" y="130"><rect class="bb__hole" x="4" y="4" width="4" height="4" rx="0.8"/></pattern>
-              <pattern id="bb-rail-t" width="72" height="12" patternUnits="userSpaceOnUse" x="24" y="22"><rect class="bb__hole" x="4" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="16" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="28" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="40" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="52" y="4" width="4" height="4" rx="0.8"/></pattern>
-              <pattern id="bb-rail-b" width="72" height="12" patternUnits="userSpaceOnUse" x="24" y="200"><rect class="bb__hole" x="4" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="16" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="28" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="40" y="4" width="4" height="4" rx="0.8"/><rect class="bb__hole" x="52" y="4" width="4" height="4" rx="0.8"/></pattern>
-            </defs>
+          <svg class="pcb" viewBox="40 0 640 320" role="img" aria-label="A two layer green PCB: an ESP32-WROOM-32E module, a 0.96 inch I2C OLED, an AMS1117 3.3 volt regulator, a 16 pin USB-C connector with a PTC fuse and TVS diode, EN and BOOT buttons, passives, two LEDs and a six pin programming header. A white USB-C cable lies unplugged beside it.">
+            <defs><linearGradient id="g-mask" x1="0" y1="0" x2="1" y2="1"><stop offset="0"/><stop offset="0.55"/><stop offset="1"/></linearGradient><linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0"/><stop offset="1"/></linearGradient><linearGradient id="g-solder" x1="0" y1="0" x2="1" y2="1"><stop offset="0"/><stop offset="0.5"/><stop offset="1"/></linearGradient><linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0"/><stop offset="0.45"/><stop offset="1"/></linearGradient><linearGradient id="g-black" x1="0" y1="0" x2="0" y2="1"><stop offset="0"/><stop offset="1"/></linearGradient><linearGradient id="g-mlcc" x1="0" y1="0" x2="0" y2="1"><stop offset="0"/><stop offset="0.45"/><stop offset="1"/></linearGradient><linearGradient id="g-white" x1="0" y1="0" x2="0" y2="1"><stop offset="0"/><stop offset="0.4"/><stop offset="1"/></linearGradient><linearGradient id="g-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0"/><stop offset="0.35"/><stop offset="0.36"/><stop offset="1"/></linearGradient><linearGradient id="g-oled" x1="0" y1="0" x2="1" y2="1"><stop offset="0"/><stop offset="1"/></linearGradient><radialGradient id="g-act" cx="0.4" cy="0.35" r="0.7"><stop offset="0"/><stop offset="1"/></radialGradient><g id="pcb-f-vbus"><path d="M412 174.4 H404 V199"/><path d="M404 223 V266 L396 274 H348 L340 266 V261"/><path d="M412 145.6 H401"/></g><g id="pcb-f-p33"><path d="M328 228 V214 M370 214 H50 V73.2 H76"/><path d="M370 214 V46 L364 40 H293 L287 46 V52"/><path d="M243.96 214 V270"/><path d="M120 214 V196"/><path d="M260 214 V231"/><path d="M50 80.4 H58"/><path d="M404 236 H411"/><path d="M404 254 H415"/></g><g id="pcb-f-sig"><path d="M66 80.4 H76 M66 80.4 V88.5"/><path d="M66 88.5 L62 92 H56"/><path d="M76 230 L79 233 H82"/><path d="M188 80.4 H200 L208 88.4 H294 L302 80.4 V52"/><path d="M188 102 H310 L317 95 V52"/><path d="M184 87.6 H196 M184 94.8 H196 M184 159.6 H198.24"/><path d="M102 196 H112"/><path d="M148 196 H158"/><path d="M173 175 V189 L166 196"/><path d="M160 220 L153 227 V233"/></g><g id="pcb-f-cc"><path d="M410 152.5 H398"/><path d="M410 170.5 H407 L403 166.5 H398"/></g><g id="pcb-f-gnd"><path d="M76 66 H60 V58"/><path d="M184 66 H196 V64"/><path d="M90 171 V184"/><path d="M94 196 H86"/><path d="M140 196 H132"/><path d="M388 152.5 H382 M388 166.5 H382"/><path d="M300 226 V234"/><path d="M366 262 V256"/><path d="M315 261 V272"/><path d="M282 231 V221"/><path d="M272 52 V64"/><path d="M416 140.8 L422 134.8 M416 179.2 L422 185.2"/><path d="M432 236 H442"/><path d="M82 247 V255"/><path d="M127 247 V255"/><path d="M66 100.5 V106"/></g><g id="pcb-fpd"><rect x="72" y="64" width="8" height="4" rx="0.6"/><rect x="180" y="64" width="8" height="4" rx="0.6"/><rect x="72" y="71.2" width="8" height="4" rx="0.6"/><rect x="180" y="71.2" width="8" height="4" rx="0.6"/><rect x="72" y="78.4" width="8" height="4" rx="0.6"/><rect x="180" y="78.4" width="8" height="4" rx="0.6"/><rect x="72" y="85.6" width="8" height="4" rx="0.6"/><rect x="180" y="85.6" width="8" height="4" rx="0.6"/><rect x="72" y="92.8" width="8" height="4" rx="0.6"/><rect x="180" y="92.8" width="8" height="4" rx="0.6"/><rect x="72" y="100" width="8" height="4" rx="0.6"/><rect x="180" y="100" width="8" height="4" rx="0.6"/><rect x="72" y="107.2" width="8" height="4" rx="0.6"/><rect x="180" y="107.2" width="8" height="4" rx="0.6"/><rect x="72" y="114.4" width="8" height="4" rx="0.6"/><rect x="180" y="114.4" width="8" height="4" rx="0.6"/><rect x="72" y="121.6" width="8" height="4" rx="0.6"/><rect x="180" y="121.6" width="8" height="4" rx="0.6"/><rect x="72" y="128.8" width="8" height="4" rx="0.6"/><rect x="180" y="128.8" width="8" height="4" rx="0.6"/><rect x="72" y="136" width="8" height="4" rx="0.6"/><rect x="180" y="136" width="8" height="4" rx="0.6"/><rect x="72" y="143.2" width="8" height="4" rx="0.6"/><rect x="180" y="143.2" width="8" height="4" rx="0.6"/><rect x="72" y="150.4" width="8" height="4" rx="0.6"/><rect x="180" y="150.4" width="8" height="4" rx="0.6"/><rect x="72" y="157.6" width="8" height="4" rx="0.6"/><rect x="180" y="157.6" width="8" height="4" rx="0.6"/><rect x="88" y="167" width="4" height="8" rx="0.6"/><rect x="97" y="167" width="4" height="8" rx="0.6"/><rect x="106" y="167" width="4" height="8" rx="0.6"/><rect x="115" y="167" width="4" height="8" rx="0.6"/><rect x="124" y="167" width="4" height="8" rx="0.6"/><rect x="133" y="167" width="4" height="8" rx="0.6"/><rect x="142" y="167" width="4" height="8" rx="0.6"/><rect x="151" y="167" width="4" height="8" rx="0.6"/><rect x="160" y="167" width="4" height="8" rx="0.6"/><rect x="169" y="167" width="4" height="8" rx="0.6"/><rect x="56.5" y="59.7" width="7" height="5" rx="0.6"/><rect x="56.5" y="71.7" width="7" height="5" rx="0.6"/><rect x="56" y="77.9" width="4" height="5" rx="0.6"/><rect x="64" y="77.9" width="4" height="5" rx="0.6"/><rect x="62.5" y="86" width="7" height="5" rx="0.6"/><rect x="62.5" y="98" width="7" height="5" rx="0.6"/><rect x="110" y="193.5" width="4" height="5" rx="0.6"/><rect x="118" y="193.5" width="4" height="5" rx="0.6"/><rect x="92" y="193.5" width="4" height="5" rx="0.6"/><rect x="100" y="193.5" width="4" height="5" rx="0.6"/><rect x="156" y="193.5" width="4" height="5" rx="0.6"/><rect x="164" y="193.5" width="4" height="5" rx="0.6"/><rect x="138" y="193.5" width="4" height="5" rx="0.6"/><rect x="146" y="193.5" width="4" height="5" rx="0.6"/><rect x="386" y="150" width="4" height="5" rx="0.6"/><rect x="394" y="150" width="4" height="5" rx="0.6"/><rect x="386" y="164" width="4" height="5" rx="0.6"/><rect x="394" y="164" width="4" height="5" rx="0.6"/><rect x="296.5" y="211.5" width="7" height="5" rx="0.6"/><rect x="296.5" y="223.5" width="7" height="5" rx="0.6"/><rect x="362.5" y="259.5" width="7" height="5" rx="0.6"/><rect x="362.5" y="271.5" width="7" height="5" rx="0.6"/><rect x="408" y="139" width="8" height="3.6" rx="0.3"/><rect x="408" y="143.8" width="8" height="3.6" rx="0.3"/><rect x="408" y="148.6" width="8" height="1.8" rx="0.3"/><rect x="408" y="151.6" width="8" height="1.8" rx="0.3"/><rect x="408" y="154.6" width="8" height="1.8" rx="0.3"/><rect x="408" y="157.6" width="8" height="1.8" rx="0.3"/><rect x="408" y="160.6" width="8" height="1.8" rx="0.3"/><rect x="408" y="163.6" width="8" height="1.8" rx="0.3"/><rect x="408" y="166.6" width="8" height="1.8" rx="0.3"/><rect x="408" y="169.6" width="8" height="1.8" rx="0.3"/><rect x="408" y="172.6" width="8" height="3.6" rx="0.3"/><rect x="408" y="177.4" width="8" height="3.6" rx="0.3"/><rect x="316" y="222" width="24" height="12" rx="1"/><rect x="312" y="256" width="6" height="10" rx="0.6"/><rect x="324.5" y="256" width="6" height="10" rx="0.6"/><rect x="337" y="256" width="6" height="10" rx="0.6"/><rect x="399" y="195.5" width="10" height="7" rx="0.6"/><rect x="399" y="219.5" width="10" height="7" rx="0.6"/><rect x="411" y="232" width="6" height="8" rx="0.6"/><rect x="429" y="232" width="6" height="8" rx="0.6"/><rect x="79" y="231" width="6" height="4" rx="0.6"/><rect x="79" y="245" width="6" height="4" rx="0.6"/><rect x="105" y="231" width="6" height="4" rx="0.6"/><rect x="105" y="245" width="6" height="4" rx="0.6"/><rect x="124" y="231" width="6" height="4" rx="0.6"/><rect x="124" y="245" width="6" height="4" rx="0.6"/><rect x="150" y="231" width="6" height="4" rx="0.6"/><rect x="150" y="245" width="6" height="4" rx="0.6"/><circle cx="260" cy="231" r="5"/><circle cx="282" cy="231" r="5"/><circle cx="420" cy="254" r="5"/></g><g id="pcb-th"><rect x="267.5" y="47.5" width="9" height="9" rx="1"/><circle cx="287" cy="52" r="4.6"/><circle cx="302" cy="52" r="4.6"/><circle cx="317" cy="52" r="4.6"/><rect x="163.01" y="265.25" width="9.5" height="9.5" rx="1"/><circle cx="183" cy="270" r="4.8"/><circle cx="198.24" cy="270" r="4.8"/><circle cx="213.48" cy="270" r="4.8"/><circle cx="228.72" cy="270" r="4.8"/><circle cx="243.96" cy="270" r="4.8"/><circle cx="54" cy="44" r="8"/><circle cx="446" cy="44" r="8"/><circle cx="54" cy="276" r="8"/><circle cx="446" cy="276" r="8"/><rect x="419.2" y="131" width="9.6" height="6" rx="3"/><rect x="445.7" y="131" width="12.6" height="6" rx="3"/><rect x="419.2" y="183" width="9.6" height="6" rx="3"/><rect x="445.7" y="183" width="12.6" height="6" rx="3"/></g><g id="pcb-vias"><circle cx="60" cy="58" r="3"/><circle cx="66" cy="106" r="3"/><circle cx="196" cy="64" r="3"/><circle cx="90" cy="184" r="3"/><circle cx="86" cy="196" r="3"/><circle cx="132" cy="196" r="3"/><circle cx="382" cy="152.5" r="3"/><circle cx="382" cy="166.5" r="3"/><circle cx="300" cy="234" r="3"/><circle cx="366" cy="256" r="3"/><circle cx="315" cy="272" r="3"/><circle cx="282" cy="221" r="3"/><circle cx="272" cy="64" r="3"/><circle cx="442" cy="236" r="3"/><circle cx="82" cy="255" r="3"/><circle cx="127" cy="255" r="3"/><circle cx="216" cy="34" r="3"/><circle cx="420" cy="66" r="3"/><circle cx="440" cy="100" r="3"/><circle cx="454" cy="90" r="3"/><circle cx="454" cy="214" r="3"/><circle cx="112" cy="100" r="3"/><circle cx="112" cy="118" r="3"/><circle cx="112" cy="136" r="3"/><circle cx="130" cy="100" r="3"/><circle cx="130" cy="118" r="3"/><circle cx="130" cy="136" r="3"/><circle cx="148" cy="100" r="3"/><circle cx="148" cy="118" r="3"/><circle cx="148" cy="136" r="3"/><circle cx="110" cy="284" r="3"/><circle cx="140" cy="284" r="3"/><circle cx="340" cy="284" r="3"/><circle cx="400" cy="284" r="3"/><circle cx="196" cy="87.6" r="3"/><circle cx="196" cy="94.8" r="3"/><circle cx="198.24" cy="159.6" r="3"/><circle cx="401" cy="145.6" r="3"/><circle cx="404" cy="192" r="3"/><circle cx="56" cy="92" r="3"/><circle cx="76" cy="230" r="3"/><circle cx="160" cy="220" r="3"/><circle cx="316" cy="210" r="3"/><circle cx="328" cy="210" r="3"/><circle cx="340" cy="210" r="3"/><circle cx="322" cy="229" r="3"/><circle cx="334" cy="229" r="3"/></g><g id="pcb-drills"><circle cx="272" cy="52" r="2"/><circle cx="287" cy="52" r="2"/><circle cx="302" cy="52" r="2"/><circle cx="317" cy="52" r="2"/><circle cx="167.76" cy="270" r="2"/><circle cx="183" cy="270" r="2"/><circle cx="198.24" cy="270" r="2"/><circle cx="213.48" cy="270" r="2"/><circle cx="228.72" cy="270" r="2"/><circle cx="243.96" cy="270" r="2"/><circle cx="54" cy="44" r="5.5"/><circle cx="446" cy="44" r="5.5"/><circle cx="54" cy="276" r="5.5"/><circle cx="446" cy="276" r="5.5"/><rect x="421" y="132.8" width="6" height="2.4" rx="1.2"/><rect x="447.5" y="132.8" width="9" height="2.4" rx="1.2"/><rect x="421" y="184.8" width="6" height="2.4" rx="1.2"/><rect x="447.5" y="184.8" width="9" height="2.4" rx="1.2"/><circle cx="430" cy="142.7" r="2"/><circle cx="430" cy="177.3" r="2"/><circle cx="60" cy="58" r="1.2"/><circle cx="66" cy="106" r="1.2"/><circle cx="196" cy="64" r="1.2"/><circle cx="90" cy="184" r="1.2"/><circle cx="86" cy="196" r="1.2"/><circle cx="132" cy="196" r="1.2"/><circle cx="382" cy="152.5" r="1.2"/><circle cx="382" cy="166.5" r="1.2"/><circle cx="300" cy="234" r="1.2"/><circle cx="366" cy="256" r="1.2"/><circle cx="315" cy="272" r="1.2"/><circle cx="282" cy="221" r="1.2"/><circle cx="272" cy="64" r="1.2"/><circle cx="442" cy="236" r="1.2"/><circle cx="82" cy="255" r="1.2"/><circle cx="127" cy="255" r="1.2"/><circle cx="216" cy="34" r="1.2"/><circle cx="420" cy="66" r="1.2"/><circle cx="440" cy="100" r="1.2"/><circle cx="454" cy="90" r="1.2"/><circle cx="454" cy="214" r="1.2"/><circle cx="112" cy="100" r="1.2"/><circle cx="112" cy="118" r="1.2"/><circle cx="112" cy="136" r="1.2"/><circle cx="130" cy="100" r="1.2"/><circle cx="130" cy="118" r="1.2"/><circle cx="130" cy="136" r="1.2"/><circle cx="148" cy="100" r="1.2"/><circle cx="148" cy="118" r="1.2"/><circle cx="148" cy="136" r="1.2"/><circle cx="110" cy="284" r="1.2"/><circle cx="140" cy="284" r="1.2"/><circle cx="340" cy="284" r="1.2"/><circle cx="400" cy="284" r="1.2"/><circle cx="196" cy="87.6" r="1.2"/><circle cx="196" cy="94.8" r="1.2"/><circle cx="198.24" cy="159.6" r="1.2"/><circle cx="401" cy="145.6" r="1.2"/><circle cx="404" cy="192" r="1.2"/><circle cx="56" cy="92" r="1.2"/><circle cx="76" cy="230" r="1.2"/><circle cx="160" cy="220" r="1.2"/><circle cx="316" cy="210" r="1.2"/><circle cx="328" cy="210" r="1.2"/><circle cx="340" cy="210" r="1.2"/><circle cx="322" cy="229" r="1.2"/><circle cx="334" cy="229" r="1.2"/></g><g id="pcb-btr"><path d="M196 87.6 H228.72 V270"/><path d="M196 94.8 H213.48 V270"/><path d="M198.24 159.6 V270"/><path d="M401 145.6 V186 L404 190 V192"/><path d="M198.24 220 H160"/><path d="M56 92 V222 L64 230 H167.76 V270"/></g><g id="pcb-silk"><path d="M70 24 V30 M190 24 V30 M70 30 H74 M186 30 H190" stroke-width="1"/><path d="M70 56 V178 H86 M190 56 V178 H178" stroke-width="1"/><path d="M208 38 H382 V212 H208 Z" stroke-width="1"/><path d="M160 260 H252 V280 H160 Z M160 264 H174" stroke-width="1"/><path d="M418 128 H460 M418 192 H460" stroke-width="1"/><path d="M302 218 H356 V266 H302 Z" stroke-width="1"/><path d="M88 190 V202 M134 190 V202 M409 231 V241" stroke-width="1.4"/><path d="M397 193 H411 M397 229 H411" stroke-width="1"/><path d="M80 229 H110 V251 H80 Z M125 229 H155 V251 H125 Z" stroke-width="1"/><circle cx="66" cy="60" r="1.6" stroke="none"/><text x="130" y="186" text-anchor="middle" stroke="none">U1</text><text x="213" y="34" text-anchor="start" stroke="none">DS1</text><text x="448" y="122" text-anchor="middle" stroke="none">J1</text><text x="156" y="274" text-anchor="end" stroke="none">J2</text><text x="298" y="248" text-anchor="end" stroke="none">U2</text><text x="378" y="272" text-anchor="start" stroke="none">C1</text><text x="290" y="222" text-anchor="end" stroke="none">C2</text><text x="98" y="208" text-anchor="middle" stroke="none">D1</text><text x="144" y="208" text-anchor="middle" stroke="none">D2</text><text x="116" y="208" text-anchor="middle" stroke="none">R5</text><text x="162" y="208" text-anchor="middle" stroke="none">R6</text><text x="392" y="146" text-anchor="middle" stroke="none">R1</text><text x="392" y="178" text-anchor="middle" stroke="none">R2</text><text x="414" y="213" text-anchor="start" stroke="none">F1</text><text x="423" y="228" text-anchor="middle" stroke="none">D3</text><text x="95" y="226" text-anchor="middle" stroke="none">SW2</text><text x="140" y="226" text-anchor="middle" stroke="none">SW1</text><text x="260" y="245" text-anchor="middle" stroke="none">TP1</text><text x="282" y="245" text-anchor="middle" stroke="none">TP2</text><text x="432" y="257" text-anchor="start" stroke="none">TP3</text><text x="45" y="64" text-anchor="start" class="pcb__silk-sm" stroke="none">C3</text><text x="45" y="83" text-anchor="start" class="pcb__silk-sm" stroke="none">R7</text><text x="45" y="99" text-anchor="start" class="pcb__silk-sm" stroke="none">C5</text><text x="95" y="258" text-anchor="middle" class="pcb__silk-sm" stroke="none">EN</text><text x="140" y="258" text-anchor="middle" class="pcb__silk-sm" stroke="none">BOOT</text><text x="260" y="251" text-anchor="middle" class="pcb__silk-sm" stroke="none">3V3</text><text x="282" y="251" text-anchor="middle" class="pcb__silk-sm" stroke="none">GND</text><text x="432" y="263" text-anchor="start" class="pcb__silk-sm" stroke="none">5V</text><text x="167.76" y="287" text-anchor="middle" class="pcb__silk-sm" stroke="none">EN</text><text x="183" y="287" text-anchor="middle" class="pcb__silk-sm" stroke="none">GND</text><text x="198.24" y="287" text-anchor="middle" class="pcb__silk-sm" stroke="none">IO0</text><text x="213.48" y="287" text-anchor="middle" class="pcb__silk-sm" stroke="none">RX</text><text x="228.72" y="287" text-anchor="middle" class="pcb__silk-sm" stroke="none">TX</text><text x="243.96" y="287" text-anchor="middle" class="pcb__silk-sm" stroke="none">3V3</text><text x="258" y="276" text-anchor="start" stroke="none">presence node</text><text x="258" y="285" text-anchor="start" class="pcb__silk-sm" stroke="none">rev A  2026</text><text x="74" y="274" text-anchor="start" class="pcb__silk-lg" stroke="none">MNR</text></g><g id="pcb-iso"><circle cx="287" cy="52" r="7.6"/><circle cx="302" cy="52" r="7.6"/><circle cx="317" cy="52" r="7.6"/><circle cx="167.76" cy="270" r="7.8"/><circle cx="198.24" cy="270" r="7.8"/><circle cx="213.48" cy="270" r="7.8"/><circle cx="228.72" cy="270" r="7.8"/><circle cx="243.96" cy="270" r="7.8"/><circle cx="54" cy="44" r="11"/><circle cx="446" cy="44" r="11"/><circle cx="54" cy="276" r="11"/><circle cx="446" cy="276" r="11"/><circle cx="196" cy="87.6" r="6"/><circle cx="196" cy="94.8" r="6"/><circle cx="198.24" cy="159.6" r="6"/><circle cx="401" cy="145.6" r="6"/><circle cx="404" cy="192" r="6"/><circle cx="56" cy="92" r="6"/><circle cx="76" cy="230" r="6"/><circle cx="160" cy="220" r="6"/></g><g id="pcb-poly33"><path d="M306 207 H352 V236 H306 Z"/></g><path id="pcb-pour" fill-rule="evenodd" d="M44 34 H456 V286 H44 Z M70 34 H190 V58 H70 Z"/></defs>
 
-            <!-- the breadboard -->
-            <rect class="bb__body" x="4" y="4" width="632" height="242" rx="8"/>
-            <path class="bb__red" d="M24 17 H620 M24 233 H620"/>
-            <path class="bb__blue" d="M24 51 H620 M24 199 H620"/>
-            <rect class="bb__groove" x="24" y="120" width="596" height="10" rx="2"/>
-            <rect x="24" y="22" width="600" height="24" fill="url(#bb-rail-t)"/>
-            <rect x="24" y="200" width="600" height="24" fill="url(#bb-rail-b)"/>
-            <rect x="24" y="60" width="600" height="60" fill="url(#bb-holes-a)"/>
-            <rect x="24" y="130" width="600" height="60" fill="url(#bb-holes-b)"/>
-            <g class="bb__marks"><text x="30" y="58" text-anchor="middle">1</text><text x="138" y="58" text-anchor="middle">10</text><text x="258" y="58" text-anchor="middle">20</text><text x="378" y="58" text-anchor="middle">30</text><text x="498" y="58" text-anchor="middle">40</text><text x="618" y="58" text-anchor="middle">50</text><text x="17" y="68.5" text-anchor="middle">a</text><text x="17" y="80.5" text-anchor="middle">b</text><text x="17" y="92.5" text-anchor="middle">c</text><text x="17" y="104.5" text-anchor="middle">d</text><text x="17" y="116.5" text-anchor="middle">e</text><text x="17" y="138.5" text-anchor="middle">f</text><text x="17" y="150.5" text-anchor="middle">g</text><text x="17" y="162.5" text-anchor="middle">h</text><text x="17" y="174.5" text-anchor="middle">i</text><text x="17" y="186.5" text-anchor="middle">j</text>
-              <text class="bb__plus" x="12" y="31">+</text><text class="bb__minus" x="12" y="43">−</text>
-              <text class="bb__minus" x="12" y="209">−</text><text class="bb__plus" x="12" y="221">+</text>
+            <!-- the white USB-C cable comes in from off the mat; the plug sits under the board so a seated plug looks inserted -->
+            <path class="pcb__cable-edge pcb__cable-seg" d="M572 70"/><path class="pcb__cable pcb__cable-seg" d="M572 70"/>
+            <path class="pcb__cable-edge pcb__cable-seg pcb__cable-over" d="M572 70"/><path class="pcb__cable pcb__cable-seg pcb__cable-over" d="M572 70"/>
+            <g class="pcb__plug" transform="translate(522 150)">
+              <rect class="pcb__plug-metal" x="0" y="-19" width="16" height="38" rx="6"/>
+              <rect class="pcb__plug-body" x="14" y="-24" width="44" height="48" rx="9"/>
+              <rect class="pcb__plug-relief" x="56" y="-11" width="18" height="22" rx="6"/>
+              <path class="pcb__plug-grip" d="M28 -14 V14 M34 -14 V14"/>
             </g>
 
-            <!-- ESP32 DevKit straddling the channel, top header in row b, so row a is free -->
-            <g class="esp">
-              <rect class="esp__usb" x="24" y="114" width="20" height="26" rx="2"/>
-              <rect class="esp__pcb" x="36" y="71" width="206" height="110" rx="4"/>
-              <rect class="esp__header" x="46" y="72" width="184" height="12" rx="1"/>
-              <rect class="esp__header" x="46" y="166" width="184" height="12" rx="1"/>
-              <g class="esp__pin"><rect x="51.5" y="75.5" width="5" height="5"/><rect x="63.5" y="75.5" width="5" height="5"/><rect x="75.5" y="75.5" width="5" height="5"/><rect x="87.5" y="75.5" width="5" height="5"/><rect x="99.5" y="75.5" width="5" height="5"/><rect x="111.5" y="75.5" width="5" height="5"/><rect x="123.5" y="75.5" width="5" height="5"/><rect x="135.5" y="75.5" width="5" height="5"/><rect x="147.5" y="75.5" width="5" height="5"/><rect x="159.5" y="75.5" width="5" height="5"/><rect x="171.5" y="75.5" width="5" height="5"/><rect x="183.5" y="75.5" width="5" height="5"/><rect x="195.5" y="75.5" width="5" height="5"/><rect x="207.5" y="75.5" width="5" height="5"/><rect x="219.5" y="75.5" width="5" height="5"/><rect x="51.5" y="169.5" width="5" height="5"/><rect x="63.5" y="169.5" width="5" height="5"/><rect x="75.5" y="169.5" width="5" height="5"/><rect x="87.5" y="169.5" width="5" height="5"/><rect x="99.5" y="169.5" width="5" height="5"/><rect x="111.5" y="169.5" width="5" height="5"/><rect x="123.5" y="169.5" width="5" height="5"/><rect x="135.5" y="169.5" width="5" height="5"/><rect x="147.5" y="169.5" width="5" height="5"/><rect x="159.5" y="169.5" width="5" height="5"/><rect x="171.5" y="169.5" width="5" height="5"/><rect x="183.5" y="169.5" width="5" height="5"/><rect x="195.5" y="169.5" width="5" height="5"/><rect x="207.5" y="169.5" width="5" height="5"/><rect x="219.5" y="169.5" width="5" height="5"/></g>
-              <g class="esp__label"><text x="54" y="92" text-anchor="middle">3V3</text><text x="66" y="92" text-anchor="middle">GND</text><text x="174" y="92" text-anchor="middle">D21</text><text x="210" y="92" text-anchor="middle">D22</text><text x="136" y="160" text-anchor="middle">ESP32 DevKit</text></g>
-              <rect class="esp__btn" x="52" y="98" width="10" height="10" rx="1"/><rect class="esp__btn" x="52" y="142" width="10" height="10" rx="1"/>
-              <circle class="esp__btn-cap" cx="57" cy="103" r="2.6"/><circle class="esp__btn-cap" cx="57" cy="147" r="2.6"/>
-              <rect class="esp__led esp__led--pwr" x="76" y="114" width="5" height="7" rx="1"/>
-              <rect class="esp__led esp__led--io" x="76" y="129" width="5" height="7" rx="1"/>
-              <rect class="esp__can" x="118" y="96" width="94" height="56" rx="3"/>
-              <text class="esp__can-text" x="165" y="122" text-anchor="middle">ESP32-WROOM-32</text>
-              <text class="esp__can-text" x="165" y="134" text-anchor="middle">Wi-Fi BT</text>
-              <rect class="esp__ant" x="212" y="96" width="26" height="56" rx="2"/>
-              <path class="esp__trace" d="M218 146 V102 H224 V140 H230 V102 H234"/>
-            </g>
-
-            <!-- 0.96 inch I2C OLED, pins in row a, the module overhangs the top edge -->
-            <g class="oled">
-              <rect class="oled__board" x="420" y="-78" width="140" height="150" rx="5"/>
-              <circle class="oled__mount" cx="430" cy="-68" r="4"/><circle class="oled__mount" cx="550" cy="-68" r="4"/>
-              <circle class="oled__mount" cx="430" cy="38" r="4"/><circle class="oled__mount" cx="550" cy="38" r="4"/>
-              <rect class="esp__header" x="440" y="60" width="56" height="12" rx="1"/>
-              <g class="esp__pin"><rect x="447.5" y="63.5" width="5" height="5"/><rect x="459.5" y="63.5" width="5" height="5"/><rect x="471.5" y="63.5" width="5" height="5"/><rect x="483.5" y="63.5" width="5" height="5"/></g>
-              <g class="esp__label"><text x="450" y="54" text-anchor="middle">GND</text><text x="462" y="54" text-anchor="middle">VCC</text><text x="474" y="54" text-anchor="middle">SCL</text><text x="486" y="54" text-anchor="middle">SDA</text></g>
-              <rect class="oled__glass" x="430" y="-56" width="120" height="84" rx="2"/>
-              <rect class="oled__screen" x="436" y="-50" width="108" height="64"/>
-              <g class="oled__ui">
-                <text class="oled__l1" x="442" y="-28">BOOT</text>
-                <text class="oled__l2" x="442" y="4"></text>
-                <rect class="oled__track" x="442" y="-18" width="94" height="7" rx="1"/>
-                <rect class="oled__bar" x="442" y="-18" width="94" height="7" rx="1"/>
+            <!-- as assembled: green mask over a GND pour and traces, ENIG pads, white silk, parts -->
+            <g class="pcb__view pcb__view--board">
+              <path class="pcb__side" d="M40 33 H460 V293 H40 Z"/>
+              <path class="pcb__mask" d="M40 30 H460 V290 H40 Z"/>
+              <use href="#pcb-pour" class="u-mpour"/>
+              <use href="#pcb-f-vbus" class="u-mc c-vbus"/>
+              <use href="#pcb-f-p33" class="u-mc c-p33"/>
+              <use href="#pcb-f-sig" class="u-mc c-sig"/>
+              <use href="#pcb-f-cc" class="u-mc c-cc"/>
+              <use href="#pcb-poly33" class="u-mpolyc"/>
+              <use href="#pcb-fpd" class="u-mpclr"/>
+              <use href="#pcb-iso" class="u-miso"/>
+              <g class="u-miso"><circle cx="124" cy="282" r="6"/><circle cx="424" cy="40" r="6"/></g>
+              <use href="#pcb-f-vbus" class="u-mt c-vbusw"/>
+              <use href="#pcb-f-p33" class="u-mt c-p33w"/>
+              <use href="#pcb-f-sig" class="u-mt c-sigw"/>
+              <use href="#pcb-f-cc" class="u-mt c-ccw"/>
+              <use href="#pcb-f-gnd" class="u-mt c-gndw"/>
+              <use href="#pcb-poly33" class="u-mpoly"/>
+              <use href="#pcb-vias" class="u-tent"/>
+              <g class="u-maskring"><circle cx="124" cy="282" r="6"/><circle cx="424" cy="40" r="6"/></g>
+              <use href="#pcb-fpd" class="u-solder"/>
+              <use href="#pcb-th" class="u-solder"/>
+              <g class="u-enig"><circle cx="260" cy="231" r="5"/><circle cx="282" cy="231" r="5"/><circle cx="420" cy="254" r="5"/><circle cx="54" cy="44" r="8"/><circle cx="446" cy="44" r="8"/><circle cx="54" cy="276" r="8"/><circle cx="446" cy="276" r="8"/></g>
+              <g class="u-gold"><circle cx="124" cy="282" r="3"/><circle cx="424" cy="40" r="3"/></g>
+              <use href="#pcb-drills" class="u-drill"/>
+              <use href="#pcb-silk" class="u-silk"/>
+              <g class="pcb__parts">
+              <rect class="pt-module" x="76" y="18" width="108" height="153" rx="2"/>
+              <path class="pt-ant" d="M84 46 V24 H92 V42 H100 V24 H108 V42 H116 V24 H124 V42 H132 V24 H140 V42 H148 V24 H156 V42 H164 V24 H172 V46"/>
+              <rect class="pt-can" x="82" y="58" width="96" height="107" rx="2"/>
+              <text class="pt-can-text" x="130" y="98" text-anchor="middle">ESP32-WROOM-32E</text>
+              <text class="pt-can-text pt-can-text--sm" x="130" y="112" text-anchor="middle">Wi-Fi BT BLE</text>
+              <text class="pt-can-text pt-can-text--sm" x="130" y="150" text-anchor="middle">4MB</text>
+              <g class="pt-gold"><rect x="76" y="64" width="3" height="4" rx="0.4"/><rect x="181" y="64" width="3" height="4" rx="0.4"/><rect x="76" y="71.2" width="3" height="4" rx="0.4"/><rect x="181" y="71.2" width="3" height="4" rx="0.4"/><rect x="76" y="78.4" width="3" height="4" rx="0.4"/><rect x="181" y="78.4" width="3" height="4" rx="0.4"/><rect x="76" y="85.6" width="3" height="4" rx="0.4"/><rect x="181" y="85.6" width="3" height="4" rx="0.4"/><rect x="76" y="92.8" width="3" height="4" rx="0.4"/><rect x="181" y="92.8" width="3" height="4" rx="0.4"/><rect x="76" y="100" width="3" height="4" rx="0.4"/><rect x="181" y="100" width="3" height="4" rx="0.4"/><rect x="76" y="107.2" width="3" height="4" rx="0.4"/><rect x="181" y="107.2" width="3" height="4" rx="0.4"/><rect x="76" y="114.4" width="3" height="4" rx="0.4"/><rect x="181" y="114.4" width="3" height="4" rx="0.4"/><rect x="76" y="121.6" width="3" height="4" rx="0.4"/><rect x="181" y="121.6" width="3" height="4" rx="0.4"/><rect x="76" y="128.8" width="3" height="4" rx="0.4"/><rect x="181" y="128.8" width="3" height="4" rx="0.4"/><rect x="76" y="136" width="3" height="4" rx="0.4"/><rect x="181" y="136" width="3" height="4" rx="0.4"/><rect x="76" y="143.2" width="3" height="4" rx="0.4"/><rect x="181" y="143.2" width="3" height="4" rx="0.4"/><rect x="76" y="150.4" width="3" height="4" rx="0.4"/><rect x="181" y="150.4" width="3" height="4" rx="0.4"/><rect x="76" y="157.6" width="3" height="4" rx="0.4"/><rect x="181" y="157.6" width="3" height="4" rx="0.4"/><rect x="88" y="168" width="4" height="3" rx="0.4"/><rect x="97" y="168" width="4" height="3" rx="0.4"/><rect x="106" y="168" width="4" height="3" rx="0.4"/><rect x="115" y="168" width="4" height="3" rx="0.4"/><rect x="124" y="168" width="4" height="3" rx="0.4"/><rect x="133" y="168" width="4" height="3" rx="0.4"/><rect x="142" y="168" width="4" height="3" rx="0.4"/><rect x="151" y="168" width="4" height="3" rx="0.4"/><rect x="160" y="168" width="4" height="3" rx="0.4"/><rect x="169" y="168" width="4" height="3" rx="0.4"/></g>
+              <g class="pt-mlcc"><rect x="56" y="61.2" width="8" height="14" rx="0.8"/></g><g class="pt-end"><rect x="56" y="61.2" width="8" height="3" rx="0.4"/><rect x="56" y="72.2" width="8" height="3" rx="0.4"/></g><g class="pt-res"><rect x="57" y="77.9" width="10" height="5" rx="0.5"/></g><g class="pt-end"><rect x="57" y="77.9" width="2" height="5" rx="0.3"/><rect x="65" y="77.9" width="2" height="5" rx="0.3"/></g><g class="pt-mlcc"><rect x="62" y="87.5" width="8" height="14" rx="0.8"/></g><g class="pt-end"><rect x="62" y="87.5" width="8" height="3" rx="0.4"/><rect x="62" y="98.5" width="8" height="3" rx="0.4"/></g>
+              <g class="pt-res"><rect x="111" y="193.5" width="10" height="5" rx="0.5"/></g><g class="pt-end"><rect x="111" y="193.5" width="2" height="5" rx="0.3"/><rect x="119" y="193.5" width="2" height="5" rx="0.3"/></g><g class="pt-ledbody"><rect x="93" y="193" width="10" height="6" rx="0.8"/></g><rect class="esp__led esp__led--pwr" x="95" y="194" width="6" height="4" rx="1"/><g class="pt-res"><rect x="157" y="193.5" width="10" height="5" rx="0.5"/></g><g class="pt-end"><rect x="157" y="193.5" width="2" height="5" rx="0.3"/><rect x="165" y="193.5" width="2" height="5" rx="0.3"/></g><g class="pt-ledbody"><rect x="139" y="193" width="10" height="6" rx="0.8"/></g><rect class="esp__led esp__led--io" x="141" y="194" width="6" height="4" rx="1"/>
+              <g class="pt-res"><rect x="387" y="150" width="10" height="5" rx="0.5"/></g><g class="pt-end"><rect x="387" y="150" width="2" height="5" rx="0.3"/><rect x="395" y="150" width="2" height="5" rx="0.3"/></g><g class="pt-res"><rect x="387" y="164" width="10" height="5" rx="0.5"/></g><g class="pt-end"><rect x="387" y="164" width="2" height="5" rx="0.3"/><rect x="395" y="164" width="2" height="5" rx="0.3"/></g><g class="pt-mlcc"><rect x="296" y="213" width="8" height="14" rx="0.8"/></g><g class="pt-end"><rect x="296" y="213" width="8" height="3" rx="0.4"/><rect x="296" y="224" width="8" height="3" rx="0.4"/></g><g class="pt-mlcc"><rect x="362" y="261" width="8" height="14" rx="0.8"/></g><g class="pt-end"><rect x="362" y="261" width="8" height="3" rx="0.4"/><rect x="362" y="272" width="8" height="3" rx="0.4"/></g>
+              <g class="pt-mlcc"><rect x="399.5" y="198" width="9" height="26" rx="0.8"/></g><g class="pt-end"><rect x="399.5" y="197.5" width="9" height="4" rx="0.4"/><rect x="399.5" y="220.5" width="9" height="4" rx="0.4"/></g>
+              <rect class="pt-ic" x="416" y="231.5" width="14" height="9" rx="1"/><rect class="pt-steel" x="417.5" y="231.5" width="2.5" height="9"/>
+              <g class="pt-steel"><rect x="83" y="231" width="24" height="18" rx="1.5"/></g><g class="pt-act"><circle cx="95" cy="240" r="5.5"/></g><g class="pt-steel"><rect x="128" y="231" width="24" height="18" rx="1.5"/></g><g class="pt-act"><circle cx="140" cy="240" r="5.5"/></g>
+              <rect class="pt-steel" x="318" y="222" width="20" height="10" rx="0.5"/>
+              <rect class="pt-ic" x="306" y="230" width="44" height="24" rx="1"/>
+              <g class="pt-steel"><rect x="312.5" y="255" width="5" height="8" rx="0.4"/><rect x="325" y="255" width="5" height="8" rx="0.4"/><rect x="337.5" y="255" width="5" height="8" rx="0.4"/></g>
+              <text class="pt-ic-text" x="328" y="244" text-anchor="middle">AMS1117</text>
+              <text class="pt-ic-text" x="328" y="251" text-anchor="middle">3.3</text><circle class="pt-dot" cx="311" cy="249" r="1.4"/>
+              <rect class="pt-steel" x="418" y="133" width="48" height="54" rx="4"/>
+              <rect class="pt-usb-mouth" x="454" y="141" width="12" height="38" rx="4"/>
+              <rect class="pt-usb-tongue" x="459" y="148" width="4" height="24" rx="1"/>
+              <path class="pt-usb-seam" d="M424 138 V182"/>
+              <rect class="pt-header" x="160" y="262" width="92" height="16" rx="1"/>
+              <g class="pt-gold"><rect x="165.76" y="268" width="4" height="4" rx="0.4"/><rect x="181" y="268" width="4" height="4" rx="0.4"/><rect x="196.24" y="268" width="4" height="4" rx="0.4"/><rect x="211.48" y="268" width="4" height="4" rx="0.4"/><rect x="226.72" y="268" width="4" height="4" rx="0.4"/><rect x="241.96" y="268" width="4" height="4" rx="0.4"/></g>
+              <g class="oled">
+                <rect class="oled__board" x="214" y="44" width="162" height="162" rx="4"/>
+                <g class="oled__mount"><circle cx="222" cy="52" r="3.4"/><circle cx="368" cy="52" r="3.4"/><circle cx="222" cy="198" r="3.4"/><circle cx="368" cy="198" r="3.4"/></g>
+                <g class="pt-solder"><circle cx="272" cy="52" r="3.2"/><circle cx="287" cy="52" r="3.2"/><circle cx="302" cy="52" r="3.2"/><circle cx="317" cy="52" r="3.2"/></g>
+                <g class="oled__pinlabels"><text x="272" y="63" text-anchor="middle">GND</text><text x="287" y="63" text-anchor="middle">VCC</text><text x="302" y="63" text-anchor="middle">SCL</text><text x="317" y="63" text-anchor="middle">SDA</text></g>
+                <rect class="oled__glass" x="222" y="68" width="146" height="110" rx="2"/>
+                <rect class="oled__screen" x="228" y="74" width="134" height="84"/>
+                <rect class="oled__flex" x="274" y="178" width="42" height="14"/>
+                <g class="oled__ui">
+                  <text class="oled__l1" x="238" y="102">BOOT</text>
+                  <rect class="oled__track" x="238" y="114" width="114" height="8" rx="1"/>
+                  <rect class="oled__bar" x="238" y="114" width="114" height="8" rx="1"/>
+                  <text class="oled__l2" x="238" y="142"></text>
+                </g>
+                <rect class="oled__glare" x="222" y="68" width="146" height="110" rx="2"/>
               </g>
             </g>
+            </g>
 
-            <!-- jumpers, hole to hole, bent square like a tidy bench -->
-            <g class="wire">
-              <path class="wire__red" d="M54 66 V28"/>
-              <path class="wire__black" d="M66 66 V40"/>
-              <path class="wire__black" d="M450 78 H402 V40"/>
-              <path class="wire__green" d="M174 66 V56 H382 V102 H486"/>
-              <path class="wire__yellow" d="M210 66 V62 H370 V90 H474"/>
-              <path class="wire__red wire__loose" d="M462 114 C 480 92, 556 96, 566 168"/>
+            <!-- layer views, the way a PCB tool shows them -->
+            <g class="pcb__view pcb__view--cad">
+              <path class="pcb__cad" d="M40 30 H460 V290 H40 Z"/>
+              <g class="pcb__layer pcb__layer--b">
+                <use href="#pcb-pour" class="u-bpour"/>
+                <use href="#pcb-btr" class="u-clear"/>
+                <use href="#pcb-iso" class="u-iso"/>
+                <g class="u-bislc"><rect x="310" y="204" width="44" height="34" rx="2"/></g>
+                <g class="u-bisl"><rect x="310" y="204" width="44" height="34" rx="2"/></g>
+                <use href="#pcb-btr" class="u-bcu"/>
+                <use href="#pcb-th" class="u-bcu-fill"/>
+                <use href="#pcb-vias" class="u-bcu-fill"/>
+              </g>
+              <g class="pcb__layer pcb__layer--f">
+              <use href="#pcb-pour" class="u-fpour"/>
+              <use href="#pcb-f-vbus" class="u-fc c-vbus"/>
+              <use href="#pcb-f-p33" class="u-fc c-p33"/>
+              <use href="#pcb-f-sig" class="u-fc c-sig"/>
+              <use href="#pcb-f-cc" class="u-fc c-cc"/>
+              <use href="#pcb-poly33" class="u-fpolyc"/>
+              <use href="#pcb-fpd" class="u-fpclr"/>
+              <use href="#pcb-iso" class="u-fiso"/>
+              <g class="u-fiso"><circle cx="124" cy="282" r="6"/><circle cx="424" cy="40" r="6"/></g>
+              <use href="#pcb-f-vbus" class="u-ft c-vbusw"/>
+              <use href="#pcb-f-p33" class="u-ft c-p33w"/>
+              <use href="#pcb-f-sig" class="u-ft c-sigw"/>
+              <use href="#pcb-f-cc" class="u-ft c-ccw"/>
+              <use href="#pcb-f-gnd" class="u-ft c-gndw"/>
+              <use href="#pcb-poly33" class="u-fpoly"/>
+                <use href="#pcb-fpd" class="u-fcu-fill"/>
+                <use href="#pcb-th" class="u-fcu-fill"/>
+                <use href="#pcb-vias" class="u-fcu-fill"/>
+                <g class="u-fcu-fill"><circle cx="124" cy="282" r="3"/><circle cx="424" cy="40" r="3"/></g>
+              </g>
+              <g class="pcb__layer pcb__layer--s">
+                <use href="#pcb-silk" class="u-silk"/>
+              </g>
+              <use href="#pcb-drills" class="u-hole"/>
+              <path class="pcb__edge" d="M40 30 H460 V290 H40 Z"/>
             </g>
-            <g class="wire__ends"><rect x="51" y="63" width="6" height="6" rx="1"/><rect x="51" y="25" width="6" height="6" rx="1"/><rect x="63" y="63" width="6" height="6" rx="1"/><rect x="63" y="37" width="6" height="6" rx="1"/><rect x="171" y="63" width="6" height="6" rx="1"/><rect x="207" y="63" width="6" height="6" rx="1"/><rect x="447" y="75" width="6" height="6" rx="1"/><rect x="399" y="37" width="6" height="6" rx="1"/><rect x="471" y="87" width="6" height="6" rx="1"/><rect x="483" y="99" width="6" height="6" rx="1"/><rect x="459" y="111" width="6" height="6" rx="1"/></g>
-            <g class="bb__notes">
-              <text x="300" y="48.5" text-anchor="middle">I2C, SDA D21, SCL D22</text>
-            </g>
-            <circle class="bb__target" cx="570" cy="28" r="7"/>
+            <circle class="pcb__target" cx="466" cy="160" r="20"/>
           </svg>
-          <button class="jumper__end" type="button" aria-describedby="jumper-hint" style="left:88.4%;top:75.4%">
-            <span class="visually-hidden">Plug in the power wire and email me</span>
+          <svg class="doodle doodle--note jumper__doodle" viewBox="0 0 200 100" style="--x:64.06%;--y:12.5%;--w:31.25%" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M84 38 C 58 44, 34 62, 22 90"/><path pathLength="1" style="--i:2" d="M12 77 L21 93 L34 81"/></g><text x="56" y="26">plug in to connect</text></svg>
+          <button class="jumper__end" type="button" aria-describedby="jumper-hint" style="left:80.94%;top:46.88%">
+            <span class="visually-hidden">Plug in the power cable and email me</span>
           </button>
+        </div>
+        <div class="pcb-views" role="group" aria-label="Board layers">
+          <button type="button" class="pcb-views__btn" data-view="board" aria-pressed="true">Board</button>
+          <button type="button" class="pcb-views__btn" data-view="fcu" aria-pressed="false">Top copper</button>
+          <button type="button" class="pcb-views__btn" data-view="bcu" aria-pressed="false">Bottom copper</button>
+          <button type="button" class="pcb-views__btn" data-view="silk" aria-pressed="false">Silkscreen</button>
         </div>
       </div>
     </div>
@@ -918,25 +977,66 @@ document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && 
     });
   }
 
+  // mail: a mailto does nothing without a desktop mail app, so on a computer open a Gmail draft instead
+  var openDraft = function (href) {
+    var to = href.replace('mailto:', '');
+    if (!matchMedia('(pointer: fine)').matches) { location.href = href; return; }
+    var url = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(to);
+    var w = window.open(url, '_blank');
+    if (w) w.opener = null; else location.href = url;
+  };
+  document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      e.preventDefault();
+      openDraft(a.getAttribute('href'));
+    });
+  });
+
   // contact: plug the display's loose power wire into the + rail, it boots and opens email
   var stage = document.querySelector('.jumper__stage');
   if (stage) {
-    var svg = stage.querySelector('svg'), wire = stage.querySelector('.wire__loose'), end = stage.querySelector('.jumper__end');
+    var svg = stage.querySelector('svg'), segs = stage.querySelectorAll('.pcb__cable-seg'), plug = stage.querySelector('.pcb__plug'), end = stage.querySelector('.jumper__end');
     var box = stage.closest('.jumper'), mail = document.querySelector('a[href^="mailto:"]');
     var l1 = stage.querySelector('.oled__l1'), l2 = stage.querySelector('.oled__l2');
-    var VCC = { x: 462, y: 114 }, RAIL = { x: 570, y: 28 }, REST = { x: 566, y: 168 }, pos = { x: REST.x, y: REST.y }, busy = false;
+    var RAIL = { x: 452, y: 160 }, REST = { x: 522, y: 150 }, pos = { x: REST.x, y: REST.y }, busy = false;
+    // the cord: a smooth spline that sags out of the plug, rises into one round loop at its far end, and leaves
+    // level from the loop's foot; a copy of the loop's rising stretch is laid over the crossing
+    var CORD = [[0, 0], [30, 5], [70, 28], [120, 50], [165, 56], [188, 36], [186, 4], [162, -10], [136, 0], [131, 24],
+                [148, 42], [180, 48], [230, 49], [320, 51], [460, 55], [700, 62]];
+    var cord = function (x0, y0) {
+      var k = 1.5, P = CORD.map(function (q) { return [x0 + q[0] * k, y0 + q[1] * k]; }), n = P.length;
+      var f = function (v) { return v.toFixed(1); };
+      var seg = function (i) {
+        var p0 = P[Math.max(0, i - 1)], p1 = P[i], p2 = P[i + 1], p3 = P[Math.min(n - 1, i + 2)];
+        return ' C ' + f(p1[0] + (p2[0] - p0[0]) / 6) + ' ' + f(p1[1] + (p2[1] - p0[1]) / 6) + ', ' +
+          f(p2[0] - (p3[0] - p1[0]) / 6) + ' ' + f(p2[1] - (p3[1] - p1[1]) / 6) + ', ' + f(p2[0]) + ' ' + f(p2[1]);
+      };
+      var run = function (from, to) {
+        var d = 'M' + f(P[from][0]) + ' ' + f(P[from][1]);
+        for (var i = from; i < to; i++) d += seg(i);
+        return d;
+      };
+      return [run(0, n - 1), run(3, 5)];
+    };
     var place = function (p) {
       pos = p;
-      var top = Math.min(VCC.y, p.y) - 22;
-      if (Math.hypot(p.x - RAIL.x, p.y - RAIL.y) < 1) wire.setAttribute('d', 'M' + VCC.x + ' ' + VCC.y + ' H' + RAIL.x + ' V' + RAIL.y);
-      else wire.setAttribute('d', 'M' + VCC.x + ' ' + VCC.y + ' C ' + (VCC.x + (p.x - VCC.x) * 0.25) + ' ' + top + ', ' + (VCC.x + (p.x - VCC.x) * 0.85) + ' ' + top + ', ' + p.x + ' ' + p.y);
-      end.style.left = (p.x / 640 * 100) + '%';
-      end.style.top = ((p.y + 84) / 334 * 100) + '%';
+      var d = cord(p.x + 74, p.y);
+      for (var i = 0; i < segs.length; i++) segs[i].setAttribute('d', d[i >> 1]);
+      plug.setAttribute('transform', 'translate(' + p.x + ' ' + p.y + ')');
+      end.style.left = ((p.x + 36 - 40) / 640 * 100) + '%';
+      end.style.top = (p.y / 320 * 100) + '%';
     };
+    var views = box.querySelectorAll('.pcb-views__btn');
+    var setView = function (v) {
+      box.dataset.view = v;
+      views.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === v)); });
+    };
+    views.forEach(function (b) { b.addEventListener('click', function () { setView(b.dataset.view); }); });
     var toSvg = function (e) {
       var pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY;
       var q = pt.matrixTransform(svg.getScreenCTM().inverse());
-      return { x: Math.max(10, Math.min(630, q.x)), y: Math.max(-80, Math.min(244, q.y)) };
+      return { x: Math.max(0, Math.min(560, q.x - 36)), y: Math.max(26, Math.min(294, q.y)) };
     };
     var ease = function (to, done) {
       if (reduce) { place(to); if (done) done(); return; }
@@ -951,6 +1051,7 @@ document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && 
     var connect = function () {
       if (busy) return;
       busy = true;
+      setView('board');
       ease(RAIL, function () {
         box.classList.add('is-connected', 'is-loading');
         screen('BOOT', 'i2c 0x3C ok');
@@ -958,7 +1059,7 @@ document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && 
         setTimeout(function () {
           box.classList.remove('is-loading');
           screen('OPENING MAIL', 'say hello');
-          if (mail) location.href = mail.getAttribute('href');
+          if (mail) openDraft(mail.getAttribute('href'));
         }, reduce ? 400 : 2100);
         setTimeout(function () {
           box.classList.remove('is-connected');
