@@ -25,7 +25,7 @@
   <div class="container nav__row">
     <a class="wordmark" href="#main" aria-label="Mariya Nenot R, back to top">Mariya Nenot R</a>
     <div class="nav__tools">
-      <span class="nav__clock num" hidden>Coimbatore <time class="nav__time">00:00</time> IST</span>
+      <span class="nav__clock num" hidden><i class="led" aria-hidden="true"></i><span class="visually-hidden nav__state"></span>Coimbatore <time class="nav__time">00:00</time> IST</span>
       <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
       <a class="nav__action" href="mailto:mariyanenot1802@gmail.com">Email me</a>
     </div>
@@ -38,6 +38,7 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="container hero__grid">
       <svg class="doodle doodle--mark" viewBox="0 0 120 120" style="--x:6rem;--y:26.5rem;--w:7rem;--doodle-delay:2.6s" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M60 12 C 88 12, 108 32, 108 60 C 108 86, 90 106, 62 108"/><path pathLength="1" style="--i:2" d="M48 107 C 26 102, 12 82, 12 60 C 12 36, 30 16, 52 13"/><path pathLength="1" style="--i:3" d="M60 20 C 82 21, 99 38, 100 60 C 100 80, 86 98, 66 100"/><circle pathLength="1" style="--i:4" cx="104" cy="96" r="4"/></g></svg>
+      <svg class="doodle doodle--cup" viewBox="0 0 130 140" style="--x:14rem;--y:23.5rem;--w:6.5rem;--doodle-delay:2.8s" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M28 54 H96 V96 C 96 112, 84 122, 70 122 H54 C 40 122, 28 112, 28 96 Z"/><path pathLength="1" style="--i:2" d="M28 54 C 44 61, 80 61, 96 54"/><path pathLength="1" style="--i:3" d="M96 66 C 117 63, 119 97, 96 99"/><path pathLength="1" style="--i:4" d="M12 128 C 40 137, 86 137, 114 128"/></g><g class="cup__steam" filter="url(#pencil)"><path pathLength="1" style="--i:5" d="M46 44 C 38 34, 54 26, 46 14"/><path pathLength="1" style="--i:6" d="M62 46 C 54 32, 71 24, 62 6"/><path pathLength="1" style="--i:7" d="M78 44 C 70 34, 86 26, 78 14"/></g></svg>
       <div class="hero__head">
         <h1 id="hero-title" class="rise"><span class="appear appear--mask" style="--d:0.1s">Embedded systems for the connected world</span></h1>
         <p class="lead appear appear--soft" style="--d:0.5s">I build IoT hardware, firmware and the software around it.</p>
@@ -378,7 +379,6 @@
   <!-- The close: contact details set as a title block -->
   <section class="close" aria-labelledby="close-title">
     <div class="container">
-      <svg class="doodle doodle--bit" viewBox="0 0 150 70" style="--x:4rem;--y:22.5rem;--w:10rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M6 36 H62 M62 16 V56 M76 16 V56 M76 36 H144"/></g><text x="48" y="68">100 nF</text></svg>
       <svg class="doodle doodle--mark" viewBox="0 0 70 140" style="--x:auto;--r:5rem;--y:21.5rem;--w:2.6rem;transform:rotate(-24deg)" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M22 110 V30 C 22 12, 48 12, 48 30 V120 C 48 134, 12 134, 12 120 V40 C 12 30, 30 30, 30 40 V104"/></g></svg>
       <svg class="doodle doodle--note" viewBox="0 0 180 110" style="--x:auto;--r:10rem;--y:-1rem;--w:10rem" aria-hidden="true" focusable="false"><g filter="url(#pencil)"><path pathLength="1" style="--i:1" d="M96 30 C 74 40, 52 62, 40 96"/><path pathLength="1" style="--i:2" d="M32 84 L39 100 L52 88"/></g><text x="92" y="30">start here</text></svg>
       <h2 id="close-title">Where can you reach me?</h2>
@@ -396,11 +396,36 @@
           <span>Coimbatore, Tamil Nadu</span>
         </div>
       </div>
+      <div class="jumper">
+        <p class="jumper__hint" id="jumper-hint">Or wire it up. Drag the jumper from you to me.</p>
+        <div class="jumper__stage">
+          <svg class="jumper__board" viewBox="0 0 480 110" aria-hidden="true" focusable="false">
+            <defs>
+              <pattern id="holes" width="16" height="16" patternUnits="userSpaceOnUse" x="2" y="3">
+                <rect class="jumper__hole" x="6" y="6" width="4" height="4" rx="1"/>
+              </pattern>
+            </defs>
+            <rect class="jumper__plate" x="1" y="1" width="478" height="108" rx="6"/>
+            <rect x="12" y="24" width="456" height="62" fill="url(#holes)"/>
+            <path class="jumper__rail" d="M12 12 H468 M12 98 H468"/>
+            <circle class="jumper__pin" cx="60" cy="55" r="7"/>
+            <circle class="jumper__pin jumper__pin--me" cx="420" cy="55" r="7"/>
+            <text class="jumper__label" x="60" y="40" text-anchor="middle">you</text>
+            <text class="jumper__label" x="420" y="40" text-anchor="middle">me</text>
+            <circle class="jumper__led" cx="452" cy="55" r="6"/>
+            <path class="jumper__wire" d="M60 55 C 90 110, 130 110, 150 80"/>
+          </svg>
+          <button class="jumper__end" type="button" aria-describedby="jumper-hint" style="left:31.25%;top:72.7%">
+            <span class="visually-hidden">Connect the wire and email me</span>
+          </button>
+        </div>
+      </div>
     </div>
   </section>
 
 </main>
 
+<canvas class="scope" aria-hidden="true"></canvas>
 <div class="serial" role="dialog" aria-modal="false" aria-labelledby="serial-title" hidden>
   <div class="serial__bar">
     <span id="serial-title">Serial monitor, 115200 baud</span>
@@ -679,7 +704,30 @@ document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && 
   }
 
   var commands = {
-    help: function () { return [['help, about, projects, contact, clear, exit', '']]; },
+    help: function () { return [['help, about, projects, contact, scan, blink, coffee, clear, exit', '']]; },
+    scan: function () {
+      var out = [info('ble', 'scanning nearby devices')];
+      document.querySelectorAll('.proj').forEach(function (p) {
+        var rssi = -40 - Math.floor(Math.random() * 50);
+        var name = p.querySelector('.proj__name').textContent;
+        out.push(['  ' + p.querySelector('.proj__no').firstChild.textContent + '  ' + name + '  ' + '\u2212' + Math.abs(rssi) + ' dBm', '']);
+      });
+      out.push(info('ble', 'end of list'));
+      return out;
+    },
+    blink: function () {
+      var led = document.querySelector('.led');
+      if (led) { led.classList.remove('led--blink'); void led.offsetWidth; led.classList.add('led--blink'); setTimeout(function () { led.classList.remove('led--blink'); }, 2400); }
+      return [info('gpio', 'LED on GPIO 2 blinking, look up at the nav')];
+    },
+    coffee: function () {
+      var cup = document.querySelector('.doodle--cup');
+      if (cup && cup.getAnimations) {
+        cup.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
+        cup.getAnimations({ subtree: true }).forEach(function (a) { a.cancel(); a.play(); });
+      }
+      return [info('desk', 'coffee refilled, back to the bench')];
+    },
     about: function () { return [['Embedded and IoT engineer in Coimbatore, Tamil Nadu.', ''], ['Firmware, circuit boards and the cloud around them.', '']]; },
     projects: function () {
       return Array.prototype.map.call(document.querySelectorAll('.proj'), function (p) {
@@ -729,6 +777,115 @@ document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && 
     var t = e.target, typingHere = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
     if ((e.key === '`' || e.key === '~') && !typingHere && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); open(); }
   });
+})();
+</script>
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // the status LED and the night shift follow the time in Coimbatore
+  var html = document.documentElement, state = document.querySelector('.nav__state'), led = document.querySelector('.led');
+  var force = /[?&]night=(0|1)/.exec(location.search);
+  var hourFmt = window.Intl ? new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hourCycle: 'h23', timeZone: 'Asia/Kolkata' }) : null;
+  function shift() {
+    var h = hourFmt ? parseInt(hourFmt.format(new Date()), 10) : 12;
+    var night = force ? force[1] === '1' : (h >= 19 || h < 6);
+    html.classList.toggle('is-night', night);
+    var text = night ? 'Off for the night in Coimbatore' : 'Daytime in Coimbatore, building';
+    if (state) state.textContent = text + '. ';
+    if (led) led.parentNode.title = text;
+  }
+  shift();
+  setInterval(shift, 60000);
+
+  // an oscilloscope trace follows the pointer across the mat and fades
+  var cv = document.querySelector('.scope'), mat = document.querySelector('.mat');
+  if (cv && mat && !reduce && matchMedia('(hover: hover) and (pointer: fine) and (min-width: 40.01rem)').matches) {
+    var ctx = cv.getContext('2d'), pts = [], running = false, dpr = Math.min(devicePixelRatio || 1, 2), ink = '';
+    var size = function () { cv.width = innerWidth * dpr; cv.height = innerHeight * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ink = getComputedStyle(html).getPropertyValue('--color-spark').trim(); };
+    size();
+    addEventListener('resize', size);
+    new MutationObserver(size).observe(html, { attributes: true, attributeFilter: ['data-theme'] });
+    var LIFE = 420;
+    var draw = function (now) {
+      ctx.clearRect(0, 0, innerWidth, innerHeight);
+      while (pts.length && now - pts[0].t > LIFE) pts.shift();
+      if (pts.length < 2) { running = false; return; }
+      ctx.lineWidth = 1.6; ctx.lineCap = 'round'; ctx.strokeStyle = ink;
+      for (var i = 1; i < pts.length; i++) {
+        var a = pts[i - 1], b = pts[i];
+        var dx = b.x - a.x, dy = b.y - a.y, len = Math.hypot(dx, dy) || 1;
+        var amp = Math.min(7, len * 0.35), wob = Math.sin(now / 40 + i * 1.3) * amp;
+        var mx = (a.x + b.x) / 2 - dy / len * wob, my = (a.y + b.y) / 2 + dx / len * wob;
+        ctx.globalAlpha = 0.55 * (1 - (now - b.t) / LIFE);
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.quadraticCurveTo(mx, my, b.x, b.y); ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(draw);
+    };
+    mat.addEventListener('pointermove', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      pts.push({ x: e.clientX, y: e.clientY, t: performance.now() });
+      if (pts.length > 40) pts.shift();
+      if (!running) { running = true; requestAnimationFrame(draw); }
+    });
+  }
+
+  // contact: drag the jumper from "you" to "me" and the email opens
+  var stage = document.querySelector('.jumper__stage');
+  if (stage) {
+    var svg = stage.querySelector('svg'), wire = stage.querySelector('.jumper__wire'), end = stage.querySelector('.jumper__end');
+    var box = stage.closest('.jumper'), mail = document.querySelector('a[href^="mailto:"]');
+    var YOU = { x: 60, y: 55 }, ME = { x: 420, y: 55 }, REST = { x: 150, y: 80 }, pos = { x: REST.x, y: REST.y };
+    var place = function (p) {
+      pos = p;
+      var sag = Math.max(YOU.y, p.y) + 30 + Math.abs(p.x - YOU.x) * 0.08;
+      wire.setAttribute('d', 'M' + YOU.x + ' ' + YOU.y + ' C ' + (YOU.x + (p.x - YOU.x) * 0.25) + ' ' + sag + ', ' + (YOU.x + (p.x - YOU.x) * 0.75) + ' ' + sag + ', ' + p.x + ' ' + p.y);
+      end.style.left = (p.x / 480 * 100) + '%';
+      end.style.top = (p.y / 110 * 100) + '%';
+    };
+    var toSvg = function (e) {
+      var pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY;
+      var q = pt.matrixTransform(svg.getScreenCTM().inverse());
+      return { x: Math.max(8, Math.min(472, q.x)), y: Math.max(8, Math.min(102, q.y)) };
+    };
+    var ease = function (to, done) {
+      if (reduce) { place(to); if (done) done(); return; }
+      var from = { x: pos.x, y: pos.y }, t0 = performance.now();
+      (function step(now) {
+        var k = Math.min(1, (now - t0) / 260), e = 1 - Math.pow(1 - k, 3);
+        place({ x: from.x + (to.x - from.x) * e, y: from.y + (to.y - from.y) * e });
+        if (k < 1) requestAnimationFrame(step); else if (done) done();
+      })(t0);
+    };
+    var connect = function () {
+      ease(ME, function () {
+        box.classList.add('is-connected');
+        setTimeout(function () { if (mail) location.href = mail.getAttribute('href'); }, 650);
+        setTimeout(function () { box.classList.remove('is-connected'); ease(REST); }, 2600);
+      });
+    };
+    var dragging = false, moved = 0, start = null;
+    end.addEventListener('pointerdown', function (e) {
+      dragging = true; moved = 0; start = { x: e.clientX, y: e.clientY };
+      end.setPointerCapture(e.pointerId); box.classList.add('is-dragging');
+    });
+    end.addEventListener('pointermove', function (e) {
+      if (!dragging) return;
+      moved = Math.max(moved, Math.hypot(e.clientX - start.x, e.clientY - start.y));
+      place(toSvg(e));
+    });
+    var drop = function () {
+      if (!dragging) return;
+      dragging = false; box.classList.remove('is-dragging');
+      if (moved < 4) return;
+      if (Math.hypot(pos.x - ME.x, pos.y - ME.y) < 34) connect(); else ease(REST);
+    };
+    end.addEventListener('pointerup', drop);
+    end.addEventListener('pointercancel', drop);
+    end.addEventListener('click', function () { if (moved < 4) connect(); });
+    place(REST);
+  }
 })();
 </script>
 </body>

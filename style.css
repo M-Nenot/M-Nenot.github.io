@@ -13,6 +13,8 @@
 /* Hallmark · answered: owner asked for the open project name to flicker on like a tube light in sky blue */
 /* Hallmark · answered: owner asked for a serial monitor easter egg, a signal meter on the BLE row and callouts on the board photo */
 /* Hallmark · answered: owner reported the project list was hard to read, so it sits on a solid sheet with larger, brighter secondary text and a softer mat grid */
+/* Hallmark · answered: owner asked for a white coffee cup drawing on the mat, with steam */
+/* Hallmark · answered: owner asked for a scope trace behind the pointer, a status LED tied to Coimbatore time, a night shift, a breadboard jumper to email and more serial commands */
 /* Hallmark · waive 37 · Caveat is used only by .chalk-dim and the hero sticky notes · the owner asked for chalk handwriting like their blueprint mat reference */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -26,6 +28,7 @@
   --color-dot-2: color-mix(in oklch, var(--color-grid-2) 50%, transparent);
   --color-sheet: var(--color-paper-2);
   --color-sheet-open: color-mix(in oklch, var(--color-paper-2), var(--color-ink) 5%);
+  --color-night-shade: oklch(8% 0.03 260 / 0.35); --color-lamp: oklch(97% 0.02 230 / 0.13);
   --color-copper: oklch(72% 0.13 55); --color-copper-dim: oklch(72% 0.13 55 / 0.35);
   --color-note-yellow: oklch(91% 0.13 98); --color-note-pink: oklch(86% 0.08 5);
   --shadow-photo: 0 2px 6px oklch(20% 0.02 260 / 0.25);
@@ -1692,4 +1695,128 @@ kbd {
 @media (max-width: 40rem) {
   .projects { padding-inline: var(--space-md); }
   .proj[open] { margin-inline: calc(var(--space-md) * -1); padding-inline: var(--space-md); }
+}
+
+/* ---------- Hero: a white coffee cup beside its ring, still steaming ---------- */
+.doodle--cup { opacity: 0.9; }
+.doodle--cup g { stroke-width: 2.6; }
+.doodle--cup .cup__steam { stroke-width: 2; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .js .doodle--cup.is-drawn .cup__steam {
+    transform-box: fill-box;
+    animation: cup-steam 3.2s ease-in-out calc(var(--doodle-delay, 0s) + 1.6s) infinite;
+  }
+}
+
+@keyframes cup-steam {
+  0% { transform: translateY(0); opacity: 1; }
+  60% { transform: translateY(-6px); opacity: 0.35; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* ---------- Nav: an LED that follows the day in Coimbatore ---------- */
+.nav__clock { display: inline-flex; align-items: center; gap: var(--space-xs); }
+
+.led {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-spark);
+  box-shadow: 0 0 6px var(--color-spark-glow);
+}
+
+.is-night .led { background: var(--color-muted); box-shadow: none; opacity: 0.6; }
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:not(.is-night) .led { animation: led-beat 1.8s ease-in-out infinite; }
+  .led.led--blink { animation: led-blink 0.2s steps(1, end) 12; }
+}
+
+@keyframes led-beat {
+  0%, 30%, 100% { opacity: 1; }
+  12% { opacity: 0.35; }
+  20% { opacity: 1; }
+  24% { opacity: 0.45; }
+}
+
+@keyframes led-blink {
+  0% { opacity: 1; background: var(--color-spark); }
+  50% { opacity: 0.1; }
+}
+
+/* ---------- Night shift: the mat dims and a lamp lights the notes ---------- */
+.is-night .mat {
+  background-image:
+    radial-gradient(ellipse 34rem 26rem at 68% 24rem, var(--color-lamp), transparent 70%),
+    radial-gradient(circle, var(--color-dot) 1.8px, transparent 2.4px),
+    radial-gradient(circle, var(--color-dot-2) 1.1px, transparent 1.6px),
+    linear-gradient(var(--color-night-shade), var(--color-night-shade));
+  background-size: auto, 80px 80px, 16px 16px, auto;
+  background-position: 0 0, -40px -40px, -8px -8px, 0 0;
+  background-repeat: no-repeat, repeat, repeat, no-repeat;
+}
+
+/* ---------- The pointer leaves a scope trace ---------- */
+.scope {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--z-sticky) - 1);
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* ---------- Contact: a breadboard jumper to email ---------- */
+.jumper { max-width: 30rem; margin-top: var(--space-2xl); }
+
+.jumper__hint { margin: 0 0 var(--space-sm); font-size: var(--text-sm); color: var(--color-ink-2); }
+
+.jumper__stage { position: relative; }
+
+.jumper__board { display: block; width: 100%; height: auto; overflow: visible; }
+
+.jumper__plate { fill: var(--color-sheet); stroke: var(--color-rule-2); stroke-width: 1.5; }
+.jumper__hole { fill: var(--color-rule-2); }
+.jumper__rail { fill: none; stroke: var(--color-rule-2); stroke-width: 2; }
+.jumper__pin { fill: var(--color-paper); stroke: var(--color-ink-2); stroke-width: 2.5; }
+.jumper__pin--me { stroke: var(--color-spark); }
+.jumper__label { font-family: var(--font-chalk); font-weight: 600; font-size: 20px; fill: var(--color-chalk); }
+.jumper__led { fill: var(--color-rule-2); transition: fill var(--dur-short) var(--ease-out); }
+.jumper__wire { fill: none; stroke: var(--color-spark); stroke-width: 4; stroke-linecap: round; }
+
+.is-connected .jumper__led { fill: var(--color-spark); filter: drop-shadow(0 0 5px var(--color-spark)); }
+
+.jumper__end {
+  position: absolute;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin: -1.375rem 0 0 -1.375rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: grab;
+  touch-action: none;
+}
+
+/* the plug at the end of the wire */
+.jumper__end::before {
+  content: "";
+  position: absolute;
+  inset: 0.85rem;
+  border-radius: 3px;
+  background: var(--color-ink);
+  box-shadow: 0 0 0 3px var(--color-spark);
+  transition: transform var(--dur-short) var(--ease-out);
+}
+
+.jumper__end:hover::before { transform: scale(1.15); }
+.is-dragging .jumper__end { cursor: grabbing; }
+.is-dragging .jumper__end::before { transform: scale(1.2); }
+.jumper__end:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .jumper__led, .jumper__end::before { transition: none; }
 }
