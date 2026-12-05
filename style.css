@@ -1820,3 +1820,5 @@ kbd {
 @media (prefers-reduced-motion: reduce) {
   .jumper__led, .jumper__end::before { transition: none; }
 }
+
+.hero__head { position: relative; }
